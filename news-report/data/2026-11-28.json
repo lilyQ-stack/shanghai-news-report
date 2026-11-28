@@ -1,0 +1,106 @@
+{
+  "date": "2026-11-28",
+  "program": "新闻报道",
+  "channel": "上海电视台新闻综合频道",
+  "scheduled_time": "18:30",
+  "program_id": "7LMwVLeyzn3",
+  "url": "https://www.kankanews.com/program/7LMwVLeyzn3/2026-11-28",
+  "fetched_at_cn": "2026-11-29T05:12:27+08:00",
+  "http_status": 200,
+  "final_url": "https://www.kankanews.com/program/7LMwVLeyzn3/2026-11-28",
+  "status": "ok",
+  "validation_notes": [],
+  "page_meta": {
+    "html_title": "20261128《新闻报道》_新闻报道_看看新闻网",
+    "marker_found": true,
+    "numbered_item_count": 17
+  },
+  "item_count": 17,
+  "items": [
+    {
+      "order": 1,
+      "duration": "33:55",
+      "title": "原创 20261128《新闻报道》"
+    },
+    {
+      "order": 2,
+      "duration": "03:23",
+      "title": "原创 AI加速落地千行百业 上海筑牢智算数字底座"
+    },
+    {
+      "order": 3,
+      "duration": "02:40",
+      "title": "原创 杉林如画银杏鎏金 解锁上海最美秋色！"
+    },
+    {
+      "order": 4,
+      "duration": "01:58",
+      "title": "原创 上海地铁计次票已售超10万张 运营部门迎“首考”做准备"
+    },
+    {
+      "order": 5,
+      "duration": "00:54",
+      "title": "央行发布《人民币存贷款利率管理规定》 逾期罚息不再“一刀切” 预计罚息利率总体将下行"
+    },
+    {
+      "order": 6,
+      "duration": "01:41",
+      "title": "原创 上海东站 站前区五地块聚焦高端商办和酒店 7栋商务楼下月可入市"
+    },
+    {
+      "order": 7,
+      "duration": "02:04",
+      "title": "原创 长三角G60科创走廊 新科技园加紧建设 打造未来产业“超级工厂”"
+    },
+    {
+      "order": 8,
+      "duration": "01:53",
+      "title": "原创 康养科技集中亮相 上海康博会勾勒智慧养老新图景"
+    },
+    {
+      "order": 9,
+      "duration": "02:49",
+      "title": "原创 从老有所养到老有颐养 申城社区养老服务“精细化”升级"
+    },
+    {
+      "order": 10,
+      "duration": "02:08",
+      "title": "原创 崇明东滩又迎候鸟越冬迁徙季 113只东方白鹳来访创新高"
+    },
+    {
+      "order": 11,
+      "duration": "02:25",
+      "title": "原创 首届“上海街超”落幕 四平路街道队夺冠"
+    },
+    {
+      "order": 12,
+      "duration": "02:38",
+      "title": "原创 上海中心高塔竞速赛开跑 40岁中国选手爆冷夺冠"
+    },
+    {
+      "order": 13,
+      "duration": "01:50",
+      "title": "原创 “重逢《牡丹亭》“献演”中国扇” 上海大歌剧院曲韵悠扬"
+    },
+    {
+      "order": 14,
+      "duration": "02:37",
+      "title": "原创 嘉定 艺术扎进村巷 “手搓”出来的陶艺村"
+    },
+    {
+      "order": 15,
+      "duration": "00:46",
+      "title": "2026 CitySPEN燃动鹏城 SMG原创IP解锁城市运动新魅力"
+    },
+    {
+      "order": 16,
+      "duration": "00:43",
+      "title": "中国参与！全球最大“人造太阳”建造又有新进展"
+    },
+    {
+      "order": 17,
+      "duration": "00:43",
+      "title": "韩国：防范AI作弊 教育部计划新增1.2万套金属探测器"
+    }
+  ]
+}
