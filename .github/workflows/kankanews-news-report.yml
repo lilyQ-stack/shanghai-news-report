@@ -11,7 +11,7 @@ on:
     - cron: '30 13 * * *'  # 21:30 Asia/Shanghai, same-day episode
     - cron: '30 22 * * *'  # 06:30 Asia/Shanghai
     - cron: '15 0 * * *'   # 08:15 Asia/Shanghai, retry
-    - cron: '45 1 * * *'   # 09:45 Asia/Shanghai, retry
+    - cron: '47 0 * * *'   # 08:47 Asia/Shanghai, retry
   push:
     paths:
       - 'news-report/fetch_kankanews.py'
@@ -38,26 +38,32 @@ jobs:
           python-version: '3.12'
       - name: Install dependencies
         run: pip install -r news-report/requirements.txt
-      - name: Resolve program date
+      - name: Resolve program dates
         id: target
         env:
           INPUT_DATE: ${{ github.event.inputs.date }}
-          SCHEDULE: ${{ github.event.schedule }}
         run: |
           if [ -n "$INPUT_DATE" ]; then
-            TARGET_DATE="$INPUT_DATE"
-          elif [ "$SCHEDULE" = "30 13 * * *" ] && [ "$(TZ=Asia/Shanghai date +%H)" -ge 19 ]; then
-            TARGET_DATE="$(TZ=Asia/Shanghai date +%F)"
+            TARGET_DATES="$INPUT_DATE"
           else
-            TARGET_DATE="$(TZ=Asia/Shanghai date -d yesterday +%F)"
+            TARGET_DATES="$(TZ=Asia/Shanghai date -d yesterday +%F) $(TZ=Asia/Shanghai date -d '2 days ago' +%F)"
+            if [ "$(TZ=Asia/Shanghai date +%H)" -ge 21 ]; then
+              TARGET_DATES="$TARGET_DATES $(TZ=Asia/Shanghai date +%F)"
+            fi
           fi
-          echo "Program date: $TARGET_DATE"
-          echo "date=$TARGET_DATE" >> "$GITHUB_OUTPUT"
-      - name: Collect program page
+          echo "Program dates: $TARGET_DATES"
+          echo "dates=$TARGET_DATES" >> "$GITHUB_OUTPUT"
+      - name: Collect program pages
         env:
-          TARGET_DATE: ${{ steps.target.outputs.date }}
-        run: python news-report/fetch_kankanews.py --date "$TARGET_DATE"
+          TARGET_DATES: ${{ steps.target.outputs.dates }}
+        run: |
+          failed=0
+          for target in $TARGET_DATES; do
+            python news-report/fetch_kankanews.py --date "$target" || failed=1
+          done
+          exit "$failed"
       - name: Commit collected data and diagnostics
+        if: ${{ !cancelled() }}
         run: |
           if [ -z "$(git status --porcelain -- news-report/data)" ]; then
             echo "No data changes to commit"
@@ -82,26 +88,32 @@ jobs:
 
 
       - name: Validate collected program data
+        if: ${{ !cancelled() }}
         env:
-          TARGET_DATE: ${{ steps.target.outputs.date }}
+          TARGET_DATES: ${{ steps.target.outputs.dates }}
         run: |
           python - <<'PY'
           import json, os
           from datetime import datetime, timedelta, timezone
           from pathlib import Path
-          date = os.environ["TARGET_DATE"]
-          path = Path("news-report/data") / f"{date}.json"
-          if not path.exists():
-              raise SystemExit(f"Missing program data: {path}")
-          data = json.loads(path.read_text(encoding="utf-8"))
-          items = data.get("items", [])
-          valid = (data.get("date") == date and data.get("program") == "新闻报道"
-                   and data.get("program_id") == "7LMwVLeyzn3" and data.get("status") == "ok"
-                   and len(items) >= 2 and items[0].get("order") == 1
-                   and date.replace("-", "") in items[0].get("title", "")
-                   and all(item.get("order") == i + 1 for i, item in enumerate(items)))
-          if not valid:
-              raise SystemExit(f"Incomplete or invalid program data: {path}")
-          print(f"Validated {date}: {len(items)} items")
+          failures = []
+          for date in os.environ["TARGET_DATES"].split():
+              path = Path("news-report/data") / f"{date}.json"
+              try:
+                  data = json.loads(path.read_text(encoding="utf-8"))
+                  items = data.get("items", [])
+                  valid = (data.get("date") == date and data.get("program") == "新闻报道"
+                           and data.get("program_id") == "7LMwVLeyzn3" and data.get("status") == "ok"
+                           and len(items) >= 2 and items[0].get("order") == 1
+                           and date.replace("-", "") in items[0].get("title", "")
+                           and all(item.get("order") == i + 1 for i, item in enumerate(items)))
+              except (OSError, ValueError, TypeError, AttributeError):
+                  valid = False
+              if valid:
+                  print(f"Validated {date}: {len(items)} items")
+              else:
+                  failures.append(date)
+          if failures:
+              raise SystemExit("Missing or invalid program data: " + ", ".join(failures))
           PY
 
