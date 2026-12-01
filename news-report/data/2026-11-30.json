@@ -1,0 +1,96 @@
+{
+  "date": "2026-11-30",
+  "program": "新闻报道",
+  "channel": "上海电视台新闻综合频道",
+  "scheduled_time": "18:30",
+  "program_id": "7LMwVLeyzn3",
+  "url": "https://www.kankanews.com/program/7LMwVLeyzn3/2026-11-30",
+  "fetched_at_cn": "2026-12-01T10:45:08+08:00",
+  "http_status": 200,
+  "final_url": "https://www.kankanews.com/program/7LMwVLeyzn3/2026-11-30",
+  "status": "ok",
+  "validation_notes": [],
+  "page_meta": {
+    "html_title": "20261130《新闻报道》_新闻报道_看看新闻网",
+    "marker_found": true,
+    "numbered_item_count": 15
+  },
+  "item_count": 15,
+  "items": [
+    {
+      "order": 1,
+      "duration": "33:04",
+      "title": "原创 20261130《新闻报道》"
+    },
+    {
+      "order": 2,
+      "duration": "03:13",
+      "title": "神舟二十三号载人飞船返回舱成功着陆 首次中外航天员联合飞行顺利完成"
+    },
+    {
+      "order": 3,
+      "duration": "02:03",
+      "title": "原创 市政府常务会议：加快建设人工智能驱动创新创业生态"
+    },
+    {
+      "order": 4,
+      "duration": "03:17",
+      "title": "原创 上海今年第十一批次土拍落槌 两地块竞拍激烈“双溢价”成交"
+    },
+    {
+      "order": 5,
+      "duration": "01:09",
+      "title": "原创 A股继续放量上攻 三大指数月线收阳"
+    },
+    {
+      "order": 6,
+      "duration": "02:26",
+      "title": "原创 申城迎罕见大回暖 层林尽染秋色宜人"
+    },
+    {
+      "order": 7,
+      "duration": "02:34",
+      "title": "原创 长三角高校毕业生秋招：提供超6万个岗位 AI成现场高频词"
+    },
+    {
+      "order": 8,
+      "duration": "01:54",
+      "title": "原创 城中村蝶变TOD综合体 张江科学城商业明年春节后“上新”"
+    },
+    {
+      "order": 9,
+      "duration": "02:41",
+      "title": "原创 2月龄婴儿患巨大腹主动脉瘤 复旦儿科携手中山医院成功“拆弹”"
+    },
+    {
+      "order": 10,
+      "duration": "03:21",
+      "title": "原创 观众中来：保安脑出血入院急救 竟发现单位未缴社保"
+    },
+    {
+      "order": 11,
+      "duration": "01:53",
+      "title": "原创 有特殊渠道低价买古董？男子诈骗女友368万元被刑拘"
+    },
+    {
+      "order": 12,
+      "duration": "01:22",
+      "title": "原创 盗窃小区“僵尸车”一男子被依法刑拘"
+    },
+    {
+      "order": 13,
+      "duration": "02:42",
+      "title": "原创 49路试点无障碍候车区 补齐轮椅乘客“最后一米”市民点赞：这是城市生活的烟火味"
+    },
+    {
+      "order": 14,
+      "duration": "00:46",
+      "title": "探索“体育+科技+娱乐”融合 2026CitySPEN深圳站收官"
+    },
+    {
+      "order": 15,
+      "duration": "01:11",
+      "title": "西班牙：初步计票结果出炉 人民党赢得参众两院选举"
+    }
+  ]
+}
