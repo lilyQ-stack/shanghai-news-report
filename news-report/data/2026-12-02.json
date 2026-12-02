@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-02",
+  "program": "新闻报道",
+  "channel": "上海电视台新闻综合频道",
+  "scheduled_time": "18:30",
+  "program_id": "7LMwVLeyzn3",
+  "url": "https://www.kankanews.com/program/7LMwVLeyzn3/2026-12-02",
+  "fetched_at_cn": "2026-12-03T01:39:42+08:00",
+  "http_status": 200,
+  "final_url": "https://www.kankanews.com/program/7LMwVLeyzn3/2026-12-02",
+  "status": "ok",
+  "validation_notes": [],
+  "page_meta": {
+    "html_title": "20261202《新闻报道》_新闻报道_看看新闻网",
+    "marker_found": true,
+    "numbered_item_count": 10
+  },
+  "item_count": 10,
+  "items": [
+    {
+      "order": 1,
+      "duration": "33:10",
+      "title": "原创 20261202《新闻报道》"
+    },
+    {
+      "order": 2,
+      "duration": "11:34",
+      "title": "原创 上海年接待入境游客量首次突破1000万人次"
+    },
+    {
+      "order": 3,
+      "duration": "02:24",
+      "title": "原创 朱忠明主持召开2027年各区工作思路座谈会 要求坚定发展信心 坚持因势利导 突出精准施策 谋划好推进好明年工作 确保取得开门红"
+    },
+    {
+      "order": 4,
+      "duration": "03:08",
+      "title": "原创 上海地铁连夜升级设备扩容系统 早高峰计次票通行效率提升"
+    },
+    {
+      "order": 5,
+      "duration": "01:29",
+      "title": "原创 暖湿气流活跃 申城今日最高温23.6°C"
+    },
+    {
+      "order": 6,
+      "duration": "05:38",
+      "title": "原创 30年来最热“上马”要来了？喷淋、冰浴加码 医疗保障加强！"
+    },
+    {
+      "order": 7,
+      "duration": "02:29",
+      "title": "原创 “打包式”联合招标 迷你小区“拼单”请物业"
+    },
+    {
+      "order": 8,
+      "duration": "01:15",
+      "title": "原创 “小阳春”续航秋色 最佳赏味期有望延长"
+    },
+    {
+      "order": 9,
+      "duration": "02:06",
+      "title": "原创 黄仁勋出席回归英伟达后的首次闭门听证会"
+    },
+    {
+      "order": 10,
+      "duration": "00:41",
+      "title": "美国知名投资人沃伦·巴菲特去世 享年96岁"
+    }
+  ]
+}
