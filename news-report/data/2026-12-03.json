@@ -1,0 +1,96 @@
+{
+  "date": "2026-12-03",
+  "program": "新闻报道",
+  "channel": "上海电视台新闻综合频道",
+  "scheduled_time": "18:30",
+  "program_id": "7LMwVLeyzn3",
+  "url": "https://www.kankanews.com/program/7LMwVLeyzn3/2026-12-03",
+  "fetched_at_cn": "2026-12-04T00:00:08+08:00",
+  "http_status": 200,
+  "final_url": "https://www.kankanews.com/program/7LMwVLeyzn3/2026-12-03",
+  "status": "ok",
+  "validation_notes": [],
+  "page_meta": {
+    "html_title": "20261203《新闻报道》_新闻报道_看看新闻网",
+    "marker_found": true,
+    "numbered_item_count": 15
+  },
+  "item_count": 15,
+  "items": [
+    {
+      "order": 1,
+      "duration": "32:40",
+      "title": "原创 20261203《新闻报道》"
+    },
+    {
+      "order": 2,
+      "duration": "01:02",
+      "title": "原创 崇明生态岛绿皮书发布 迈入生态价值实现新阶段"
+    },
+    {
+      "order": 3,
+      "duration": "02:43",
+      "title": "原创 朱忠明调研上海电气集团 要求在新一轮改革中锻造硬核实力 在发展先进制造业、培育新质生产力中更好发挥标杆引领作用"
+    },
+    {
+      "order": 4,
+      "duration": "01:06",
+      "title": "原创 朱忠明会见加拿大鹅公司负责人 希望打造更多高端化融合化沉浸式消费体验场景"
+    },
+    {
+      "order": 5,
+      "duration": "03:05",
+      "title": "原创 提前超额“交卷”！上海残疾人家庭无障碍改造今年有望超4300户"
+    },
+    {
+      "order": 6,
+      "duration": "02:41",
+      "title": "原创 21号线首批列车亮相 预计明年开通实现8线换乘"
+    },
+    {
+      "order": 7,
+      "duration": "02:57",
+      "title": "原创 胸科医院：牵头创新疗法全球临床试验 攻坚晚期肺癌耐药难题"
+    },
+    {
+      "order": 8,
+      "duration": "03:28",
+      "title": "原创 3.8万名上马跑友领取装备 期待上马加入大满贯行列"
+    },
+    {
+      "order": 9,
+      "duration": "02:51",
+      "title": "原创 8年前上海救治的“螃蟹女孩”，如今跑出人生冠军路"
+    },
+    {
+      "order": 10,
+      "duration": "00:42",
+      "title": "原创 真事改编、真机演练 浦东国际机场开展“沪航2026”综合演练"
+    },
+    {
+      "order": 11,
+      "duration": "02:27",
+      "title": "原创 “假春天”唤醒樱花桂花牡丹 申城“春花秋色”罕见同框"
+    },
+    {
+      "order": 12,
+      "duration": "01:34",
+      "title": "原创 天气这么热，还能冬令进补吗？"
+    },
+    {
+      "order": 13,
+      "duration": "02:14",
+      "title": "原创 上海公安出入境：政策服务双驱动 打造“来华第一站”"
+    },
+    {
+      "order": 14,
+      "duration": "02:01",
+      "title": "原创 男子7万元现金藏月饼盒 寄出前警方成功劝阻"
+    },
+    {
+      "order": 15,
+      "duration": "01:18",
+      "title": "闭门质询次日 黄仁勋意外现身英伟达开发者大会"
+    }
+  ]
+}
