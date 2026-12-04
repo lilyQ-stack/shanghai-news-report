@@ -1,0 +1,96 @@
+{
+  "date": "2026-12-04",
+  "program": "新闻报道",
+  "channel": "上海电视台新闻综合频道",
+  "scheduled_time": "18:30",
+  "program_id": "7LMwVLeyzn3",
+  "url": "https://www.kankanews.com/program/7LMwVLeyzn3/2026-12-04",
+  "fetched_at_cn": "2026-12-05T05:34:37+08:00",
+  "http_status": 200,
+  "final_url": "https://www.kankanews.com/program/7LMwVLeyzn3/2026-12-04",
+  "status": "ok",
+  "validation_notes": [],
+  "page_meta": {
+    "html_title": "20261204《新闻报道》_新闻报道_看看新闻网",
+    "marker_found": true,
+    "numbered_item_count": 15
+  },
+  "item_count": 15,
+  "items": [
+    {
+      "order": 1,
+      "duration": "34:06",
+      "title": "原创 20261204《新闻报道》"
+    },
+    {
+      "order": 2,
+      "duration": "03:13",
+      "title": "原创 中共上海市委常委会举行会议 传达学习习近平总书记在纪念朱德同志诞辰140周年座谈会上的重要讲话精神"
+    },
+    {
+      "order": 3,
+      "duration": "02:40",
+      "title": "原创 打通路网“毛细血管”申城改扩建道路建设“加速度”"
+    },
+    {
+      "order": 4,
+      "duration": "02:45",
+      "title": "原创 上海启动2027跨年迎新消费季 发放“乐购上海”消费券 200余场活动接力上新"
+    },
+    {
+      "order": 5,
+      "duration": "02:33",
+      "title": "原创 上海新出让宅地可不再配建5%保障房？配建5%要求不变 货币化配建或将成为主流"
+    },
+    {
+      "order": 6,
+      "duration": "02:14",
+      "title": "原创 超强厄尔尼诺“硬控”双休日申城冲击27°C"
+    },
+    {
+      "order": 7,
+      "duration": "02:18",
+      "title": "原创 跑出自己的节奏 2026上海马拉松周末开跑"
+    },
+    {
+      "order": 8,
+      "duration": "01:25",
+      "title": "MiniMax发布新一代旗舰模型M4"
+    },
+    {
+      "order": 9,
+      "duration": "02:02",
+      "title": "原创 观察超大城市治理“上海样本”外国规划专家来沪“取经”"
+    },
+    {
+      "order": 10,
+      "duration": "03:25",
+      "title": "原创 共享单车之困：正规停放点 为何成“禁区”？"
+    },
+    {
+      "order": 11,
+      "duration": "02:45",
+      "title": "原创 女子网恋假军官被骗“投资”警方及时拦截保住120万元现金"
+    },
+    {
+      "order": 12,
+      "duration": "02:04",
+      "title": "原创 观众中来：市民拍美照不慎落水 保安救人遇险幸得众人相助"
+    },
+    {
+      "order": 13,
+      "duration": "02:40",
+      "title": "原创 上海“科研候鸟”跨越千里南繁育种 每年超10万份种子在海南选育 回上海结果"
+    },
+    {
+      "order": 14,
+      "duration": "01:03",
+      "title": "原创 议员轮番上阵拷问 黄仁勋出席美国参议院公开听证会"
+    },
+    {
+      "order": 15,
+      "duration": "00:31",
+      "title": "AI破解风险导致加密资产价格暴跌 比特币跌至两年来最低"
+    }
+  ]
+}
