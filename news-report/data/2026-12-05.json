@@ -1,0 +1,96 @@
+{
+  "date": "2026-12-05",
+  "program": "新闻报道",
+  "channel": "上海电视台新闻综合频道",
+  "scheduled_time": "18:30",
+  "program_id": "7LMwVLeyzn3",
+  "url": "https://www.kankanews.com/program/7LMwVLeyzn3/2026-12-05",
+  "fetched_at_cn": "2026-12-06T05:25:05+08:00",
+  "http_status": 200,
+  "final_url": "https://www.kankanews.com/program/7LMwVLeyzn3/2026-12-05",
+  "status": "ok",
+  "validation_notes": [],
+  "page_meta": {
+    "html_title": "20261205《新闻报道》_新闻报道_看看新闻网",
+    "marker_found": true,
+    "numbered_item_count": 15
+  },
+  "item_count": 15,
+  "items": [
+    {
+      "order": 1,
+      "duration": "33:44",
+      "title": "原创 20261205《新闻报道》"
+    },
+    {
+      "order": 2,
+      "duration": "02:32",
+      "title": "原创 脑机接口迈入临床应用元年 上海加速打造产业高地 国家级数据中心启动筹建 打通脑机接口数据壁垒"
+    },
+    {
+      "order": 3,
+      "duration": "01:27",
+      "title": "原创 申城今日最高温25.2°C创纪录 即将上演冷暖急转"
+    },
+    {
+      "order": 4,
+      "duration": "02:57",
+      "title": "原创 银杏树下赏爵士乐 最美舞台奏响“醉美”秋色"
+    },
+    {
+      "order": 5,
+      "duration": "02:56",
+      "title": "原创 上马健身跑今晨开跑 8000名跑者快乐奔跑"
+    },
+    {
+      "order": 6,
+      "duration": "01:32",
+      "title": "原创 2026上海马拉松明晨开跑 部分路段今夜起实施动态管控"
+    },
+    {
+      "order": 7,
+      "duration": "03:13",
+      "title": "原创 中餐申遗成功，老外在上海喜欢怎样的中餐？"
+    },
+    {
+      "order": 8,
+      "duration": "02:39",
+      "title": "原创 浦东机场化身城市音乐厅“交响快闪”圈粉海内外旅客"
+    },
+    {
+      "order": 9,
+      "duration": "01:21",
+      "title": "原创 宝山具身智能赋能中心落成 千亿级产业集群加速跃升"
+    },
+    {
+      "order": 10,
+      "duration": "02:26",
+      "title": "原创 为手术安全再上一道“保险”仁济医院启用手术智能体"
+    },
+    {
+      "order": 11,
+      "duration": "02:50",
+      "title": "原创 玩表节：世界级名表汇聚张园 货值超2亿元多款首发"
+    },
+    {
+      "order": 12,
+      "duration": "02:23",
+      "title": "原创 价值210万元黄金险被骗 上海警方精准锁定电诈新套路"
+    },
+    {
+      "order": 13,
+      "duration": "02:12",
+      "title": "原创 联合国“国际志愿者年”中国主场活动在沪举行"
+    },
+    {
+      "order": 14,
+      "duration": "01:47",
+      "title": "原创 第十六届中国航展 海军三艘主战舰艇亮相"
+    },
+    {
+      "order": 15,
+      "duration": "00:56",
+      "title": "美国纽约：下班途中遭围殴 华人厨师不治身亡"
+    }
+  ]
+}
