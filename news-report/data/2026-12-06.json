@@ -1,0 +1,96 @@
+{
+  "date": "2026-12-06",
+  "program": "新闻报道",
+  "channel": "上海电视台新闻综合频道",
+  "scheduled_time": "18:30",
+  "program_id": "7LMwVLeyzn3",
+  "url": "https://www.kankanews.com/program/7LMwVLeyzn3/2026-12-06",
+  "fetched_at_cn": "2026-12-07T05:26:28+08:00",
+  "http_status": 200,
+  "final_url": "https://www.kankanews.com/program/7LMwVLeyzn3/2026-12-06",
+  "status": "ok",
+  "validation_notes": [],
+  "page_meta": {
+    "html_title": "20261206《新闻报道》_新闻报道_看看新闻网",
+    "marker_found": true,
+    "numbered_item_count": 15
+  },
+  "item_count": 15,
+  "items": [
+    {
+      "order": 1,
+      "duration": "33:19",
+      "title": "原创 20261206《新闻报道》"
+    },
+    {
+      "order": 2,
+      "duration": "01:43",
+      "title": "原创 局地突破30°C！申城再创12月同期最热纪录"
+    },
+    {
+      "order": 3,
+      "duration": "00:57",
+      "title": "原创 北方较强冷空气明天影响申城 阴雨登场"
+    },
+    {
+      "order": 4,
+      "duration": "02:08",
+      "title": "原创 聚上海创未来 第六届“海聚英才”全球创新创业大会开幕"
+    },
+    {
+      "order": 5,
+      "duration": "01:53",
+      "title": "原创 三十励新 2026上海马拉松在外滩鸣枪起跑"
+    },
+    {
+      "order": 6,
+      "duration": "03:51",
+      "title": "原创 2026上海马拉松 湿热天气三万人开跑 专业保障助跑者安全完赛"
+    },
+    {
+      "order": 7,
+      "duration": "02:42",
+      "title": "原创 从“草根”赛事起步 三十上马跑向大满贯"
+    },
+    {
+      "order": 8,
+      "duration": "02:49",
+      "title": "原创 探索高中与大学贯通衔接 上科大“芯智班”春招宣讲进校园"
+    },
+    {
+      "order": 9,
+      "duration": "02:01",
+      "title": "原创 高铁宝山站“城市客厅”钢结构吊装完成 明年春节前站房初具雏形"
+    },
+    {
+      "order": 10,
+      "duration": "02:47",
+      "title": "原创 上海再添4A级景区 记者观察：新场古镇的“新”生意"
+    },
+    {
+      "order": 11,
+      "duration": "03:18",
+      "title": "原创 观众中来：“围猎式”卖保险？认知障碍老人被同一代理人签下9份保单"
+    },
+    {
+      "order": 12,
+      "duration": "01:38",
+      "title": "原创 崇明 西沙湿地“红杉映水”全年最佳观赏期来了"
+    },
+    {
+      "order": 13,
+      "duration": "02:04",
+      "title": "原创 上海电竞大师赛 赛程首次跨越两个周末 打造全球电竞之都标杆IP"
+    },
+    {
+      "order": 14,
+      "duration": "02:09",
+      "title": "美国：更多视频还原华人厨师地铁遭袭经过"
+    },
+    {
+      "order": 15,
+      "duration": "00:46",
+      "title": "沙特也门互袭升级 中国使馆再发提醒"
+    }
+  ]
+}
