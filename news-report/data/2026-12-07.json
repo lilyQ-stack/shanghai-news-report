@@ -1,0 +1,121 @@
+{
+  "date": "2026-12-07",
+  "program": "新闻报道",
+  "channel": "上海电视台新闻综合频道",
+  "scheduled_time": "18:30",
+  "program_id": "7LMwVLeyzn3",
+  "url": "https://www.kankanews.com/program/7LMwVLeyzn3/2026-12-07",
+  "fetched_at_cn": "2026-12-08T11:07:18+08:00",
+  "http_status": 200,
+  "final_url": "https://www.kankanews.com/program/7LMwVLeyzn3/2026-12-07",
+  "status": "ok",
+  "validation_notes": [],
+  "page_meta": {
+    "html_title": "20261207《新闻报道》_新闻报道_看看新闻网",
+    "marker_found": true,
+    "numbered_item_count": 20
+  },
+  "item_count": 20,
+  "items": [
+    {
+      "order": 1,
+      "duration": "33:07",
+      "title": "原创 20261207《新闻报道》"
+    },
+    {
+      "order": 2,
+      "duration": "01:16",
+      "title": "习近平主持中共中央政治局会议 分析研究2027年经济工作 研究部署党风廉政建设和反腐败工作"
+    },
+    {
+      "order": 3,
+      "duration": "00:08",
+      "title": "上海市委主要负责同志职务调整"
+    },
+    {
+      "order": 4,
+      "duration": "01:27",
+      "title": "原创 国内同类产品首次出口 “上海造”硝酸吸收塔启运印尼"
+    },
+    {
+      "order": 5,
+      "duration": "00:58",
+      "title": "原创 上海高精尖装备出海提速 前10月“一带一路”贸易同比增长25%"
+    },
+    {
+      "order": 6,
+      "duration": "00:44",
+      "title": "原创 特斯拉上海超级工厂500万辆整车下线 占世界市场二分之一"
+    },
+    {
+      "order": 7,
+      "duration": "02:06",
+      "title": "原创 第十六届中国航展开幕 飞行表演精彩纷呈"
+    },
+    {
+      "order": 8,
+      "duration": "01:41",
+      "title": "原创 纳斯达克今起开启23小时交易 与A股重合3.5小时"
+    },
+    {
+      "order": 9,
+      "duration": "02:19",
+      "title": "原创 上海：700余架警用无人机融入实战 多场景护航城市发展"
+    },
+    {
+      "order": 10,
+      "duration": "00:55",
+      "title": "原创 医保个人账户跨省共济 全面支持跨省就医配药"
+    },
+    {
+      "order": 11,
+      "duration": "02:33",
+      "title": "原创 街道搭台民企出资源 弄堂里“长”出养老服务站"
+    },
+    {
+      "order": 12,
+      "duration": "02:04",
+      "title": "原创 误入“仙境”！昨夜今晨大雾笼罩申城"
+    },
+    {
+      "order": 13,
+      "duration": "00:43",
+      "title": "原创 申城午后北风吹 气温“大跳水”"
+    },
+    {
+      "order": 14,
+      "duration": "00:41",
+      "title": "原创 气温骤变在即 专家提醒心脑血管疾病老人尽量“家里蹲”"
+    },
+    {
+      "order": 15,
+      "duration": "02:35",
+      "title": "原创 大雪时节腌菜腌肉 “冬藏”美味蕴含智慧"
+    },
+    {
+      "order": 16,
+      "duration": "02:10",
+      "title": "原创 长宁 首个区级“文商旅体展绿一站式”服务平台 让市集审批时限压缩75%"
+    },
+    {
+      "order": 17,
+      "duration": "01:41",
+      "title": "原创 卢浮宫珍藏瓷板画领衔 法国宫廷御窑珍品首度亮相申城"
+    },
+    {
+      "order": 18,
+      "duration": "00:47",
+      "title": "原创 辰山植物园：长江纽带 生命对话"
+    },
+    {
+      "order": 19,
+      "duration": "00:44",
+      "title": "原创 外交部：望美方依法公正处理中国公民遇袭身亡案"
+    },
+    {
+      "order": 20,
+      "duration": "02:42",
+      "title": "原创 美国：华人厨师遇害引众怒 全美举行多场声援活动"
+    }
+  ]
+}
