@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-08",
+  "program": "新闻报道",
+  "channel": "上海电视台新闻综合频道",
+  "scheduled_time": "18:30",
+  "program_id": "7LMwVLeyzn3",
+  "url": "https://www.kankanews.com/program/7LMwVLeyzn3/2026-12-08",
+  "fetched_at_cn": "2026-12-09T08:14:36+08:00",
+  "http_status": 200,
+  "final_url": "https://www.kankanews.com/program/7LMwVLeyzn3/2026-12-08",
+  "status": "ok",
+  "validation_notes": [],
+  "page_meta": {
+    "html_title": "20261208《新闻报道》_新闻报道_看看新闻网",
+    "marker_found": true,
+    "numbered_item_count": 16
+  },
+  "item_count": 16,
+  "items": [
+    {
+      "order": 1,
+      "duration": "32:36",
+      "title": "原创 20261208《新闻报道》"
+    },
+    {
+      "order": 2,
+      "duration": "05:05",
+      "title": "原创 上海市召开全市领导干部会议 石泰峰宣布中央决定 张国清讲话 朱忠明发言"
+    },
+    {
+      "order": 3,
+      "duration": "02:19",
+      "title": "张国清主持市委常委会会议 进一步学习贯彻党的二十届五中全会精神 研究部署持之以恒推进全面从严治党、加强市委常委会自身建设、做好岁末年初经济社会发展工作"
+    },
+    {
+      "order": 4,
+      "duration": "01:54",
+      "title": "原创 市政府常务会议：深化危险化学品全链条安全治理 确保治理措施落地见效 牢牢守住安全底线"
+    },
+    {
+      "order": 5,
+      "duration": "00:59",
+      "title": "原创 朱忠明会见韩国首尔市市长 共签两市深化友好交流备忘录"
+    },
+    {
+      "order": 6,
+      "duration": "03:00",
+      "title": "原创 热度不减！11月申城楼市累计成交2.77万套"
+    },
+    {
+      "order": 7,
+      "duration": "02:01",
+      "title": "原创 岁末揽储升温 部分中小银行大额存单“秒空”"
+    },
+    {
+      "order": 8,
+      "duration": "02:44",
+      "title": "原创 百年愚园路，何以“酷”上全球榜单？"
+    },
+    {
+      "order": 9,
+      "duration": "01:42",
+      "title": "原创 第十六届中国航展 深受震撼！台湾同胞、国际友人近距离感受“大国重器”"
+    },
+    {
+      "order": 10,
+      "duration": "00:55",
+      "title": "原创 第十六届中国航展 上海航天星PU首次亮相 给卫星装上“太空大脑”"
+    },
+    {
+      "order": 11,
+      "duration": "01:06",
+      "title": "原创 24小时“走过”三个季节 申城气温大跳水"
+    },
+    {
+      "order": 12,
+      "duration": "01:23",
+      "title": "原创 气温“过山车” 心脑血管、呼吸道感染等急诊患者增多"
+    },
+    {
+      "order": 13,
+      "duration": "01:57",
+      "title": "原创 《罪与罚》上海首演 艾夫曼芭蕾舞团三部曲驻演大歌剧院"
+    },
+    {
+      "order": 14,
+      "duration": "01:47",
+      "title": "原创 奉贤新城 加速15分钟社区生活圈建设 文体活动中心即将上新"
+    },
+    {
+      "order": 15,
+      "duration": "02:16",
+      "title": "原创 中国公民在美遇袭身亡 两名未成年嫌疑人被控谋杀罪"
+    },
+    {
+      "order": 16,
+      "duration": "00:50",
+      "title": "中国物理学家黄燕萍入选《自然》年度十大科学人物"
+    }
+  ]
+}
