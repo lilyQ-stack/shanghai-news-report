@@ -1,0 +1,96 @@
+{
+  "date": "2026-12-09",
+  "program": "新闻报道",
+  "channel": "上海电视台新闻综合频道",
+  "scheduled_time": "18:30",
+  "program_id": "7LMwVLeyzn3",
+  "url": "https://www.kankanews.com/program/7LMwVLeyzn3/2026-12-09",
+  "fetched_at_cn": "2026-12-10T12:26:55+08:00",
+  "http_status": 200,
+  "final_url": "https://www.kankanews.com/program/7LMwVLeyzn3/2026-12-09",
+  "status": "ok",
+  "validation_notes": [],
+  "page_meta": {
+    "html_title": "20261209《新闻报道》_新闻报道_看看新闻网",
+    "marker_found": true,
+    "numbered_item_count": 15
+  },
+  "item_count": 15,
+  "items": [
+    {
+      "order": 1,
+      "duration": "32:27",
+      "title": "原创 20261209《新闻报道》"
+    },
+    {
+      "order": 2,
+      "duration": "03:24",
+      "title": "原创 记者观察 27.1万立方米，丈量上海造船新空间"
+    },
+    {
+      "order": 3,
+      "duration": "01:00",
+      "title": "原创 朱忠明会见国际汽联主席 推动更多顶级赛事活动在沪落地"
+    },
+    {
+      "order": 4,
+      "duration": "02:52",
+      "title": "原创 上海：成熟一宗“上新”一宗 两幅宅地年末开拍"
+    },
+    {
+      "order": 5,
+      "duration": "00:45",
+      "title": "京沪高铁再提速！全部采用复兴号按时速350公里运行 北京南至上海虹桥间：首开一站直达列车 全程4小时08分"
+    },
+    {
+      "order": 6,
+      "duration": "01:05",
+      "title": "2026上海台北城市论坛：将于12月16日在台北举行 国台办：两岸城市交流没有“双向受限” 只有民进党当局“单向卡关”"
+    },
+    {
+      "order": 7,
+      "duration": "02:21",
+      "title": "原创 气温“过山车”结束 申城开启缓步降温"
+    },
+    {
+      "order": 8,
+      "duration": "02:27",
+      "title": "原创 新闻特写：校园午餐暖心暖胃 既有“锅气”又有温度"
+    },
+    {
+      "order": 9,
+      "duration": "01:45",
+      "title": "原创 上海将新增一条北上出省交通大动脉 S16蕰川高速：首个工区结构贯通 未来将与高铁宝山站联动"
+    },
+    {
+      "order": 10,
+      "duration": "02:17",
+      "title": "“最严电池安全国标”征求意见 碰撞后60分钟内不爆炸不起火"
+    },
+    {
+      "order": 11,
+      "duration": "02:00",
+      "title": "原创 全球首艘风帆助力RORO运输船在沪交付 巨大货舱可运飞机部件"
+    },
+    {
+      "order": 12,
+      "duration": "04:10",
+      "title": "原创 拍胸脯保证！虹口这一旧房更新项目兑现“不放弃的承诺”"
+    },
+    {
+      "order": 13,
+      "duration": "02:22",
+      "title": "原创 “防空利剑”亮相 “上海技术”惊艳珠海航展"
+    },
+    {
+      "order": 14,
+      "duration": "02:39",
+      "title": "原创 中国公民在美遇害案持续发酵 东方卫视记者探访案发现场"
+    },
+    {
+      "order": 15,
+      "duration": "00:38",
+      "title": "70多年来首次 韩国拟下调刑事责任年龄门槛至13周岁"
+    }
+  ]
+}
