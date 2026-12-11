@@ -1,0 +1,106 @@
+{
+  "date": "2026-12-11",
+  "program": "新闻报道",
+  "channel": "上海电视台新闻综合频道",
+  "scheduled_time": "18:30",
+  "program_id": "7LMwVLeyzn3",
+  "url": "https://www.kankanews.com/program/7LMwVLeyzn3/2026-12-11",
+  "fetched_at_cn": "2026-12-11T22:56:21+08:00",
+  "http_status": 200,
+  "final_url": "https://www.kankanews.com/program/7LMwVLeyzn3/2026-12-11",
+  "status": "ok",
+  "validation_notes": [],
+  "page_meta": {
+    "html_title": "20261211《新闻报道》_新闻报道_看看新闻网",
+    "marker_found": true,
+    "numbered_item_count": 17
+  },
+  "item_count": 17,
+  "items": [
+    {
+      "order": 1,
+      "duration": "32:54",
+      "title": "原创 20261211《新闻报道》"
+    },
+    {
+      "order": 2,
+      "duration": "03:52",
+      "title": "市委常委会举行扩大会议 传达中央经济工作会议精神 张国清：强化为国担当使命意识 满怀信心充满自豪继续当好排头兵先行者"
+    },
+    {
+      "order": 3,
+      "duration": "01:35",
+      "title": "原创 上海 无目的地海上游将转入常态化运营 明年一季度投放3个航次"
+    },
+    {
+      "order": 4,
+      "duration": "01:56",
+      "title": "原创 既能烧甲醇还能借风力！“沪荣轮”装载5600辆汽车上海首航"
+    },
+    {
+      "order": 5,
+      "duration": "02:39",
+      "title": "原创 2026“感动上海”年度人物揭晓 10位先进个人和集体当选"
+    },
+    {
+      "order": 6,
+      "duration": "02:25",
+      "title": "原创 全国首方落地华山医院 卒中复发预防新药临床投用"
+    },
+    {
+      "order": 7,
+      "duration": "02:03",
+      "title": "原创 带状疱疹疫苗“打一免一”活动倒计时 社区医院接种预约增多"
+    },
+    {
+      "order": 8,
+      "duration": "02:17",
+      "title": "第十六届中国航展迎来首个公众开放日 陆海空展区开展登机登舰互动体验迎观众"
+    },
+    {
+      "order": 9,
+      "duration": "00:42",
+      "title": "《影之刃零》斩获2026年TGA最佳动作游戏大奖 “守护所爱之人”中国武侠叩响世界游戏大门"
+    },
+    {
+      "order": 10,
+      "duration": "03:18",
+      "title": "原创 25载执着寻亲，迎来跨越63年手足团圆"
+    },
+    {
+      "order": 11,
+      "duration": "02:06",
+      "title": "原创 黄兴公园一期改造完工 全龄友好“惊喜”开园"
+    },
+    {
+      "order": 12,
+      "duration": "00:35",
+      "title": "原创 北横中运量首批新车入库 左右“四开门”适配道路资源"
+    },
+    {
+      "order": 13,
+      "duration": "01:40",
+      "title": "原创 下周一气温又下“新台阶” 海湾红叶迎来最佳观赏期"
+    },
+    {
+      "order": 14,
+      "duration": "00:37",
+      "title": "原创 “蓝天下的至爱”下周暖心启幕 慈善公益活动超300项"
+    },
+    {
+      "order": 15,
+      "duration": "01:24",
+      "title": "原创 国际剑联世界杯上海站 “女承父业”剑道上成长 青年选手参赛剑指奥运会"
+    },
+    {
+      "order": 16,
+      "duration": "01:58",
+      "title": "原创 现场直击：中国公民纽约地铁遇害案再开庭"
+    },
+    {
+      "order": 17,
+      "duration": "01:12",
+      "title": "马尔代夫：百年罕见！遭遇1878年来首次强气旋风暴 中国驻马尔代夫大使馆发布安全提醒"
+    }
+  ]
+}
