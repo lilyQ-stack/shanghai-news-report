@@ -1,0 +1,96 @@
+{
+  "date": "2026-12-12",
+  "program": "新闻报道",
+  "channel": "上海电视台新闻综合频道",
+  "scheduled_time": "18:30",
+  "program_id": "7LMwVLeyzn3",
+  "url": "https://www.kankanews.com/program/7LMwVLeyzn3/2026-12-12",
+  "fetched_at_cn": "2026-12-12T22:42:40+08:00",
+  "http_status": 200,
+  "final_url": "https://www.kankanews.com/program/7LMwVLeyzn3/2026-12-12",
+  "status": "ok",
+  "validation_notes": [],
+  "page_meta": {
+    "html_title": "20261212《新闻报道》_新闻报道_看看新闻网",
+    "marker_found": true,
+    "numbered_item_count": 15
+  },
+  "item_count": 15,
+  "items": [
+    {
+      "order": 1,
+      "duration": "34:09",
+      "title": "原创 20261212《新闻报道》"
+    },
+    {
+      "order": 2,
+      "duration": "05:03",
+      "title": "原创 闲置农宅变身保租房 上海保租房筹措“加码上新”"
+    },
+    {
+      "order": 3,
+      "duration": "00:49",
+      "title": "原创 努力稳住房地产市场 沪深北三所同日发布房企发债新规"
+    },
+    {
+      "order": 4,
+      "duration": "01:02",
+      "title": "原创 朱忠明会见伦敦金融城市长"
+    },
+    {
+      "order": 5,
+      "duration": "02:34",
+      "title": "原创 “妆点新春”消费券全城派 申城商圈人气旺盛"
+    },
+    {
+      "order": 6,
+      "duration": "01:49",
+      "title": "原创 普陀：商圈多重优惠让利 迎新消费季聚人气"
+    },
+    {
+      "order": 7,
+      "duration": "03:17",
+      "title": "原创 麻醉药用量最多可降80%！“现代针刺麻醉”首个国标在沪发布"
+    },
+    {
+      "order": 8,
+      "duration": "02:52",
+      "title": "原创 欧洲旅行社组团“逛”中医院 老外被海派中医“硬控”"
+    },
+    {
+      "order": 9,
+      "duration": "01:56",
+      "title": "原创 冬至祭扫迎首个高峰日 停车及接驳服务进一步升级"
+    },
+    {
+      "order": 10,
+      "duration": "02:56",
+      "title": "原创 2026“感动上海”年度人物 从救火英雄到快递小哥 黄凯辉的浴火重生"
+    },
+    {
+      "order": 11,
+      "duration": "01:44",
+      "title": "原创 申城本轮冲击入冬失败 近十年来冬天频繁“迟到”"
+    },
+    {
+      "order": 12,
+      "duration": "02:10",
+      "title": "原创 天气偏暖致南北菜源“碰头” 蔬菜价格下跌明显"
+    },
+    {
+      "order": 13,
+      "duration": "01:39",
+      "title": "原创 国际汽联颁奖盛会首次落户中国 周冠宇担任主持人"
+    },
+    {
+      "order": 14,
+      "duration": "03:12",
+      "title": "原创 记者调查 “深坑酒店”明年换牌 地标引流后如何留客？"
+    },
+    {
+      "order": 15,
+      "duration": "00:28",
+      "title": "塞尔维亚一军工厂爆炸致人员死亡 约700人受伤"
+    }
+  ]
+}
