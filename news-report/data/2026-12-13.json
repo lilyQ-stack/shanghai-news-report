@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-13",
+  "program": "新闻报道",
+  "channel": "上海电视台新闻综合频道",
+  "scheduled_time": "18:30",
+  "program_id": "7LMwVLeyzn3",
+  "url": "https://www.kankanews.com/program/7LMwVLeyzn3/2026-12-13",
+  "fetched_at_cn": "2026-12-13T21:16:24+08:00",
+  "http_status": 200,
+  "final_url": "https://www.kankanews.com/program/7LMwVLeyzn3/2026-12-13",
+  "status": "ok",
+  "validation_notes": [],
+  "page_meta": {
+    "html_title": "20261213《新闻报道》_新闻报道_看看新闻网",
+    "marker_found": true,
+    "numbered_item_count": 16
+  },
+  "item_count": 16,
+  "items": [
+    {
+      "order": 1,
+      "duration": "33:30",
+      "title": "原创 20261213《新闻报道》"
+    },
+    {
+      "order": 2,
+      "duration": "00:27",
+      "title": "习近平离京赴迈阿密出席二十国集团领导人峰会"
+    },
+    {
+      "order": 3,
+      "duration": "02:42",
+      "title": "原创 上海口岸日均汽车出口超万辆，底气何来？"
+    },
+    {
+      "order": 4,
+      "duration": "03:04",
+      "title": "原创 海上新观察：赛车“奥斯卡”为何选择上海？"
+    },
+    {
+      "order": 5,
+      "duration": "01:36",
+      "title": "原创 淞沪抗战纪念馆举行国家公祭日悼念活动"
+    },
+    {
+      "order": 6,
+      "duration": "00:47",
+      "title": "原创 京沪联动推出审判日本战犯专题展"
+    },
+    {
+      "order": 7,
+      "duration": "00:20",
+      "title": "原创 申城普降中到大雨 南部雨势更明显"
+    },
+    {
+      "order": 8,
+      "duration": "00:47",
+      "title": "原创 上海：下周太阳继续“流浪” 入冬可能性较大"
+    },
+    {
+      "order": 9,
+      "duration": "02:02",
+      "title": "原创 国补市补岁末收尾 家电数码等产品迎销售高峰"
+    },
+    {
+      "order": 10,
+      "duration": "02:13",
+      "title": "原创 新版医保目录实施在即 多方对接推动创新药尽快入院"
+    },
+    {
+      "order": 11,
+      "duration": "02:31",
+      "title": "原创 普陀 海心剧院首度向公众开放 红旗村村民听见“海心第一声”"
+    },
+    {
+      "order": 12,
+      "duration": "03:20",
+      "title": "原创 杨浦 无业委会的新型社区，基层治理怎么做？"
+    },
+    {
+      "order": 13,
+      "duration": "04:21",
+      "title": "原创 观众中来 记者调查：围墙紧贴我家！求助路上全是“不归我管”"
+    },
+    {
+      "order": 14,
+      "duration": "01:41",
+      "title": "原创 服务窗口变“急救前哨” 上海移动营业厅集中安装AED"
+    },
+    {
+      "order": 15,
+      "duration": "01:37",
+      "title": "塞尔维亚军工厂爆炸事故已造成11人死亡 中国驻塞尔维亚大使馆：20多名中企员工受伤 均无生命危险"
+    },
+    {
+      "order": 16,
+      "duration": "03:15",
+      "title": "原创 美国：多地集会游行悼念梁杰财 呼唤“安全和公正”"
+    }
+  ]
+}
