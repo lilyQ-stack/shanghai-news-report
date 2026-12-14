@@ -1,0 +1,96 @@
+{
+  "date": "2026-12-14",
+  "program": "新闻报道",
+  "channel": "上海电视台新闻综合频道",
+  "scheduled_time": "18:30",
+  "program_id": "7LMwVLeyzn3",
+  "url": "https://www.kankanews.com/program/7LMwVLeyzn3/2026-12-14",
+  "fetched_at_cn": "2026-12-14T21:55:19+08:00",
+  "http_status": 200,
+  "final_url": "https://www.kankanews.com/program/7LMwVLeyzn3/2026-12-14",
+  "status": "ok",
+  "validation_notes": [],
+  "page_meta": {
+    "html_title": "20261214《新闻报道》_新闻报道_看看新闻网",
+    "marker_found": true,
+    "numbered_item_count": 15
+  },
+  "item_count": 15,
+  "items": [
+    {
+      "order": 1,
+      "duration": "32:17",
+      "title": "原创 20261214《新闻报道》"
+    },
+    {
+      "order": 2,
+      "duration": "03:12",
+      "title": "习近平抵达迈阿密出席二十国集团领导人第二十一次峰会"
+    },
+    {
+      "order": 3,
+      "duration": "02:04",
+      "title": "原创 记者观察：G20议程“瘦身”多边协调迎“大考”"
+    },
+    {
+      "order": 4,
+      "duration": "00:27",
+      "title": "十二届市委十次全会12月21日召开"
+    },
+    {
+      "order": 5,
+      "duration": "02:12",
+      "title": "原创 申城入冬偏晚9天 西部北部或见雨夹雪"
+    },
+    {
+      "order": 6,
+      "duration": "02:44",
+      "title": "原创 虹桥枢纽周边特色商圈发力 把“流量”变“留量”让“过客”成“顾客”"
+    },
+    {
+      "order": 7,
+      "duration": "01:35",
+      "title": "2027年起 调整部分消费税征收环节、税目、税率"
+    },
+    {
+      "order": 8,
+      "duration": "01:12",
+      "title": "原创 长三角一体化示范区：七年累计推出制度创新成果167项"
+    },
+    {
+      "order": 9,
+      "duration": "02:36",
+      "title": "原创 先生态后产业 西岑水乡崛起科创之城"
+    },
+    {
+      "order": 10,
+      "duration": "03:15",
+      "title": "原创 回家路“走”了86年！复旦团队为19岁抗日烈士找到家人"
+    },
+    {
+      "order": 11,
+      "duration": "03:26",
+      "title": "原创 恶意投诉，胁迫金融机构以牟利？上海警方严打“代理维权”犯罪 抓获130余名犯罪嫌疑人"
+    },
+    {
+      "order": 12,
+      "duration": "02:44",
+      "title": "原创 演员自曝感染肝吸虫 医生提醒：食用淡水鱼生有风险"
+    },
+    {
+      "order": 13,
+      "duration": "02:12",
+      "title": "原创 受厄尔尼诺影响鱼油产品涨价 最大涨幅超70%"
+    },
+    {
+      "order": 14,
+      "duration": "01:34",
+      "title": "加沙：一孕妇在空袭中丧生 腹内胎儿被紧急救出"
+    },
+    {
+      "order": 15,
+      "duration": "00:34",
+      "title": "法国：大熊猫双胞胎即将回中国 民众依依惜别"
+    }
+  ]
+}
