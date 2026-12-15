@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-15",
+  "program": "新闻报道",
+  "channel": "上海电视台新闻综合频道",
+  "scheduled_time": "18:30",
+  "program_id": "7LMwVLeyzn3",
+  "url": "https://www.kankanews.com/program/7LMwVLeyzn3/2026-12-15",
+  "fetched_at_cn": "2026-12-16T00:06:21+08:00",
+  "http_status": 200,
+  "final_url": "https://www.kankanews.com/program/7LMwVLeyzn3/2026-12-15",
+  "status": "ok",
+  "validation_notes": [],
+  "page_meta": {
+    "html_title": "20261215《新闻报道》_新闻报道_看看新闻网",
+    "marker_found": true,
+    "numbered_item_count": 14
+  },
+  "item_count": 14,
+  "items": [
+    {
+      "order": 1,
+      "duration": "33:35",
+      "title": "原创 20261215《新闻报道》"
+    },
+    {
+      "order": 2,
+      "duration": "02:03",
+      "title": "习近平出席二十国集团领导人第二十一次峰会并发表重要讲话"
+    },
+    {
+      "order": 3,
+      "duration": "04:18",
+      "title": "原创 张国清在推进“五个中心”建设调研时强调 以排头兵姿态和先行者担当高质量抓好落实 不断塑造发展新动能新优势 持续提升城市能级和核心竞争力"
+    },
+    {
+      "order": 4,
+      "duration": "02:35",
+      "title": "原创 上海市政府党组会议举行传达学习中央经济工作会议精神"
+    },
+    {
+      "order": 5,
+      "duration": "02:39",
+      "title": "原创 市政府召开经济形势专家座谈会 朱忠明听取意见建议 指出以加快建设“五个中心”为主攻方向 统筹牵引明年工作"
+    },
+    {
+      "order": 6,
+      "duration": "00:43",
+      "title": "原创 4.89万亿元！上海前11个月外贸规模已超去年全年"
+    },
+    {
+      "order": 7,
+      "duration": "02:11",
+      "title": "原创 雨夹雪、冰粒“打卡”申城 未来太阳“请假”阴冷持续"
+    },
+    {
+      "order": 8,
+      "duration": "03:04",
+      "title": "原创 从3C认证到“新国标”民航充电宝新规征求意见"
+    },
+    {
+      "order": 9,
+      "duration": "03:31",
+      "title": "原创 上海新房价格涨幅领跑70城 联动明显二手房价十连涨"
+    },
+    {
+      "order": 10,
+      "duration": "02:02",
+      "title": "原创 浦东美术馆 当代艺术家达明安·赫斯特近百件代表作首度来华"
+    },
+    {
+      "order": 11,
+      "duration": "01:53",
+      "title": "原创 轨交23号线：车辆基地建设年底基本收尾 22座车站已封顶19座"
+    },
+    {
+      "order": 12,
+      "duration": "01:14",
+      "title": "原创 19楼窗外浓烟冒出 威海路一小区突发火情 消防迅速赶赴现场处置 约十分钟控制火情"
+    },
+    {
+      "order": 13,
+      "duration": "01:50",
+      "title": "原创 8元“盗版”游戏周边卖了200多万！警方打掉跨省制售假团伙"
+    },
+    {
+      "order": 14,
+      "duration": "02:57",
+      "title": "原创 美国：中国公民梁杰财遇袭身亡案三名嫌犯再次出庭"
+    }
+  ]
+}
