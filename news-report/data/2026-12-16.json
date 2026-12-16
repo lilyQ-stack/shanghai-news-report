@@ -1,0 +1,106 @@
+{
+  "date": "2026-12-16",
+  "program": "新闻报道",
+  "channel": "上海电视台新闻综合频道",
+  "scheduled_time": "18:30",
+  "program_id": "7LMwVLeyzn3",
+  "url": "https://www.kankanews.com/program/7LMwVLeyzn3/2026-12-16",
+  "fetched_at_cn": "2026-12-17T05:52:35+08:00",
+  "http_status": 200,
+  "final_url": "https://www.kankanews.com/program/7LMwVLeyzn3/2026-12-16",
+  "status": "ok",
+  "validation_notes": [],
+  "page_meta": {
+    "html_title": "20261216《新闻报道》_新闻报道_看看新闻网",
+    "marker_found": true,
+    "numbered_item_count": 17
+  },
+  "item_count": 17,
+  "items": [
+    {
+      "order": 1,
+      "duration": "33:13",
+      "title": "原创 20261216《新闻报道》"
+    },
+    {
+      "order": 2,
+      "duration": "03:15",
+      "title": "习近平继续出席二十国集团领导人第二十一次峰会"
+    },
+    {
+      "order": 3,
+      "duration": "03:32",
+      "title": "原创 张国清继续调研“五个中心”建设 要求推动建设不断提升能级 强调充分发挥全面从严治党根本保障作用 扎实抓好各项战略举措和重大任务落地落实"
+    },
+    {
+      "order": 4,
+      "duration": "01:51",
+      "title": "原创 朱忠明向新一届上海仲裁委员会组成人员颁发聘书"
+    },
+    {
+      "order": 5,
+      "duration": "01:04",
+      "title": "原创 朱忠明会见林德公司负责人"
+    },
+    {
+      "order": 6,
+      "duration": "01:40",
+      "title": "原创 4.3°C！刷新下半年最低气温 申城明晨更冷"
+    },
+    {
+      "order": 7,
+      "duration": "02:24",
+      "title": "原创 记者见闻 低温之下，地铁“体检队”的深夜接力"
+    },
+    {
+      "order": 8,
+      "duration": "02:17",
+      "title": "原创 保障低温雨雪天安全出行 路政彻夜待命交警提前上岗"
+    },
+    {
+      "order": 9,
+      "duration": "00:54",
+      "title": "充电宝“年抛”？民航局最新回应 民航局：考虑到存量等因素 会广泛听取意见预留合理过渡期"
+    },
+    {
+      "order": 10,
+      "duration": "02:09",
+      "title": "原创 蓬皮杜中心近80件馆藏集结“想象现实”大展亮相西岸美术馆"
+    },
+    {
+      "order": 11,
+      "duration": "02:17",
+      "title": "原创 迭代节奏加快 字节跳动在沪发布新一代视频生成大模型"
+    },
+    {
+      "order": 12,
+      "duration": "01:47",
+      "title": "原创 2026年“新时代·好记者”全国巡讲活动走进上海"
+    },
+    {
+      "order": 13,
+      "duration": "00:36",
+      "title": "原创 第二届新时代广播电视和网络视听艺术创新发展论坛在沪举行"
+    },
+    {
+      "order": 14,
+      "duration": "01:59",
+      "title": "原创 地铁3/4号线因雨天列车打滑 早高峰班次间隔延长"
+    },
+    {
+      "order": 15,
+      "duration": "02:20",
+      "title": "原创 恶意差评餐饮店只为索赔 警方侦破一起敲诈勒索案"
+    },
+    {
+      "order": 16,
+      "duration": "01:39",
+      "title": "原创 保障冬季用气需求 上海燃气落实天然气资源逾60亿立方米"
+    },
+    {
+      "order": 17,
+      "duration": "00:44",
+      "title": "泰国将向外国游客收取旅游入境费"
+    }
+  ]
+}
