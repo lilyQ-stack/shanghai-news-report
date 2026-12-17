@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-17",
+  "program": "新闻报道",
+  "channel": "上海电视台新闻综合频道",
+  "scheduled_time": "18:30",
+  "program_id": "7LMwVLeyzn3",
+  "url": "https://www.kankanews.com/program/7LMwVLeyzn3/2026-12-17",
+  "fetched_at_cn": "2026-12-18T02:34:39+08:00",
+  "http_status": 200,
+  "final_url": "https://www.kankanews.com/program/7LMwVLeyzn3/2026-12-17",
+  "status": "ok",
+  "validation_notes": [],
+  "page_meta": {
+    "html_title": "20261217《新闻报道》_新闻报道_看看新闻网",
+    "marker_found": true,
+    "numbered_item_count": 16
+  },
+  "item_count": 16,
+  "items": [
+    {
+      "order": 1,
+      "duration": "33:12",
+      "title": "原创 20261217《新闻报道》"
+    },
+    {
+      "order": 2,
+      "duration": "03:10",
+      "title": "原创 从“卷价格”到“卷科技”中国跨境电商出口迎来新跃升"
+    },
+    {
+      "order": 3,
+      "duration": "02:37",
+      "title": "原创 朱忠明在上海市中央安全生产考核巡查反馈问题整改暨岁末年初安全生产工作视频部署会上要求 从严从实从快推进全面整改 全面提升安全治理水平"
+    },
+    {
+      "order": 4,
+      "duration": "01:00",
+      "title": "阳光限时“打卡”雨水明天重返申城"
+    },
+    {
+      "order": 5,
+      "duration": "01:47",
+      "title": "原创 下周市区气温将首度触达冰点 市民用水如何保障？"
+    },
+    {
+      "order": 6,
+      "duration": "01:27",
+      "title": "“2026上海台北城市论坛”在台北举行 沪台签署时尚产业交通经验交流合作备忘录"
+    },
+    {
+      "order": 7,
+      "duration": "02:47",
+      "title": "原创 2027黄浦区跨年迎新消费季启幕 近百项活动轮番上新"
+    },
+    {
+      "order": 8,
+      "duration": "00:23",
+      "title": "上海考研规定考生须摘眼镜检查"
+    },
+    {
+      "order": 9,
+      "duration": "02:16",
+      "title": "原创 2027届高校毕业生冬季招聘会 7000余岗位 部分企业推出“实习+正式岗”"
+    },
+    {
+      "order": 10,
+      "duration": "02:17",
+      "title": "原创 为蛋白质拍“动态电影”有望助力新药研发 上海科学家研发新一代蛋白质动态结构预测模型"
+    },
+    {
+      "order": 11,
+      "duration": "01:00",
+      "title": "涉“幽灵外卖”快手被罚没4.17亿元"
+    },
+    {
+      "order": 12,
+      "duration": "02:48",
+      "title": "原创 全球总动员！最大规模“八大山人”大展将亮相上博东馆"
+    },
+    {
+      "order": 13,
+      "duration": "02:58",
+      "title": "原创 观众中来：查缴“回流药“万余盒 上海警方打击整治医保诈骗"
+    },
+    {
+      "order": 14,
+      "duration": "02:19",
+      "title": "原创 专挑违规上门打针人员下手 警方跨省追捕“碰瓷式”敲诈团伙"
+    },
+    {
+      "order": 15,
+      "duration": "02:09",
+      "title": "原创 带状疱疹入冬高发 医生：有人查出肺栓塞"
+    },
+    {
+      "order": 16,
+      "duration": "01:39",
+      "title": "美国：联邦调查局启动“安全通行行动”打击纽约地铁暴力犯罪"
+    }
+  ]
+}
