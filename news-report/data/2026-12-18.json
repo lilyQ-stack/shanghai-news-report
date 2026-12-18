@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-18",
+  "program": "新闻报道",
+  "channel": "上海电视台新闻综合频道",
+  "scheduled_time": "18:30",
+  "program_id": "7LMwVLeyzn3",
+  "url": "https://www.kankanews.com/program/7LMwVLeyzn3/2026-12-18",
+  "fetched_at_cn": "2026-12-19T02:17:15+08:00",
+  "http_status": 200,
+  "final_url": "https://www.kankanews.com/program/7LMwVLeyzn3/2026-12-18",
+  "status": "ok",
+  "validation_notes": [],
+  "page_meta": {
+    "html_title": "20261218《新闻报道》_新闻报道_看看新闻网",
+    "marker_found": true,
+    "numbered_item_count": 16
+  },
+  "item_count": 16,
+  "items": [
+    {
+      "order": 1,
+      "duration": "33:28",
+      "title": "原创 20261218《新闻报道》"
+    },
+    {
+      "order": 2,
+      "duration": "03:02",
+      "title": "原创 张国清在浦东新区调研 强调更好发挥“五个中心”核心承载区优势 勇挑最重担子敢啃最硬骨头 努力成为高水平改革开放开路先锋 全力打造社会主义现代化建设引领区"
+    },
+    {
+      "order": 3,
+      "duration": "02:06",
+      "title": "原创 算法设计与实验验证结合 AI加速新药研发"
+    },
+    {
+      "order": 4,
+      "duration": "01:42",
+      "title": "原创 申城今日最高温仅9°C 明晚或再现雨夹雪"
+    },
+    {
+      "order": 5,
+      "duration": "02:05",
+      "title": "原创 2027豫园灯会1月15日亮灯 持续38天"
+    },
+    {
+      "order": 6,
+      "duration": "01:40",
+      "title": "原创 2026年度中国游戏产业年会在沪举行 近7亿玩家撑起3714亿元市场 双双创下新高"
+    },
+    {
+      "order": 7,
+      "duration": "02:40",
+      "title": "原创 记者观察“游戏沪十条”落地一年间 徐汇游戏产业集聚成势"
+    },
+    {
+      "order": 8,
+      "duration": "02:41",
+      "title": "片仔癀申请渐冻症相关专利 专家：专利审查不负责确证临床疗效 不等于临床可用"
+    },
+    {
+      "order": 9,
+      "duration": "00:59",
+      "title": "官方通报China GT上海站撞车起火事故"
+    },
+    {
+      "order": 10,
+      "duration": "02:10",
+      "title": "原创 跨境期货交易平台狂吸12亿 上海警方破获非法经营大案"
+    },
+    {
+      "order": 11,
+      "duration": "01:15",
+      "title": "原创 让听障人士看懂话剧 上海推出首个无障碍听障话剧专场"
+    },
+    {
+      "order": 12,
+      "duration": "03:13",
+      "title": "原创 观众中来：记者调查 小区滑梯割伤孩童 游乐设施安全谁来把关？"
+    },
+    {
+      "order": 13,
+      "duration": "01:44",
+      "title": "原创 小伙连续上网突然倒下 民警紧急救助送医脱险"
+    },
+    {
+      "order": 14,
+      "duration": "01:40",
+      "title": "原创 网球场变身冰上剧场 国际冰演《梦旅人》在沪首秀"
+    },
+    {
+      "order": 15,
+      "duration": "02:06",
+      "title": "日本通过新版“安保三文件”加速“再军事化”引发担忧"
+    },
+    {
+      "order": 16,
+      "duration": "01:48",
+      "title": "梁杰财案15岁女嫌犯出庭 示威者要求伸张正义"
+    }
+  ]
+}
