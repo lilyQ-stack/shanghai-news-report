@@ -1,0 +1,111 @@
+{
+  "date": "2026-12-19",
+  "program": "新闻报道",
+  "channel": "上海电视台新闻综合频道",
+  "scheduled_time": "18:30",
+  "program_id": "7LMwVLeyzn3",
+  "url": "https://www.kankanews.com/program/7LMwVLeyzn3/2026-12-19",
+  "fetched_at_cn": "2026-12-20T01:47:40+08:00",
+  "http_status": 200,
+  "final_url": "https://www.kankanews.com/program/7LMwVLeyzn3/2026-12-19",
+  "status": "ok",
+  "validation_notes": [],
+  "page_meta": {
+    "html_title": "20261219《新闻报道》_新闻报道_看看新闻网",
+    "marker_found": true,
+    "numbered_item_count": 18
+  },
+  "item_count": 18,
+  "items": [
+    {
+      "order": 1,
+      "duration": "33:30",
+      "title": "原创 20261219《新闻报道》"
+    },
+    {
+      "order": 2,
+      "duration": "03:50",
+      "title": "原创 中共上海市委常委会举行会议 传达学习习近平总书记在中国文联十二大、中国作协十一大开幕式上的重要讲话精神"
+    },
+    {
+      "order": 3,
+      "duration": "00:22",
+      "title": "世界人工智能合作组织进入实体化运行新阶段"
+    },
+    {
+      "order": 4,
+      "duration": "02:16",
+      "title": "原创 “黑科技”成打卡点 AI消费品闪耀淮海路"
+    },
+    {
+      "order": 5,
+      "duration": "02:10",
+      "title": "原创 上海年末掀起“添金”热 羊年生肖金提前走俏"
+    },
+    {
+      "order": 6,
+      "duration": "00:41",
+      "title": "原创 申城年味渐浓 西岸梦中心开启“水岸新春季”"
+    },
+    {
+      "order": 7,
+      "duration": "02:14",
+      "title": "原创 徐家汇气象站全年降水量破历史纪录！"
+    },
+    {
+      "order": 8,
+      "duration": "02:09",
+      "title": "原创 冬至祭扫客流高峰启动 平安有序更显温情"
+    },
+    {
+      "order": 9,
+      "duration": "02:06",
+      "title": "原创 2027年全国硕士研究生招生考试开考 347万人奔赴考场"
+    },
+    {
+      "order": 10,
+      "duration": "00:49",
+      "title": "四部门约谈哈尔滨市政府主要负责人 对所有涉及人员严肃追责问责"
+    },
+    {
+      "order": 11,
+      "duration": "02:26",
+      "title": "原创 上海九家地产猪肉企业发布质量承诺 坚决杜绝病死弱猪进入产业链 主动接受社会监督"
+    },
+    {
+      "order": 12,
+      "duration": "01:04",
+      "title": "三部门通报尊界V800刹车踏板断裂问题调查情况"
+    },
+    {
+      "order": 13,
+      "duration": "02:17",
+      "title": "原创 普陀：按标准袋结算 装修垃圾清运“明白消费”"
+    },
+    {
+      "order": 14,
+      "duration": "01:54",
+      "title": "原创 污水排放监测数据造假 两名涉案人员被提起公诉"
+    },
+    {
+      "order": 15,
+      "duration": "01:37",
+      "title": "原创 观众中来：高空抛物砸坏轿车 一男子被依法行政拘留"
+    },
+    {
+      "order": 16,
+      "duration": "02:29",
+      "title": "原创 限速40飙至130！司机开“斗气”车因危险驾驶罪获刑三个月"
+    },
+    {
+      "order": 17,
+      "duration": "00:45",
+      "title": "原创 第三十三届“蓝天下的至爱”慈善活动温暖启幕"
+    },
+    {
+      "order": 18,
+      "duration": "01:51",
+      "title": "原创 美国：寒风中吊唁 梁杰财告别仪式在纽约举行"
+    }
+  ]
+}
