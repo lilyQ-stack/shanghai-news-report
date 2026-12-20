@@ -1,0 +1,116 @@
+{
+  "date": "2026-12-20",
+  "program": "新闻报道",
+  "channel": "上海电视台新闻综合频道",
+  "scheduled_time": "18:30",
+  "program_id": "7LMwVLeyzn3",
+  "url": "https://www.kankanews.com/program/7LMwVLeyzn3/2026-12-20",
+  "fetched_at_cn": "2026-12-21T01:53:02+08:00",
+  "http_status": 200,
+  "final_url": "https://www.kankanews.com/program/7LMwVLeyzn3/2026-12-20",
+  "status": "ok",
+  "validation_notes": [],
+  "page_meta": {
+    "html_title": "20261220《新闻报道》_新闻报道_看看新闻网",
+    "marker_found": true,
+    "numbered_item_count": 19
+  },
+  "item_count": 19,
+  "items": [
+    {
+      "order": 1,
+      "duration": "33:56",
+      "title": "原创 20261220《新闻报道》"
+    },
+    {
+      "order": 2,
+      "duration": "01:02",
+      "title": "原创 王毅出席世界人工智能合作组织理事会全体会议"
+    },
+    {
+      "order": 3,
+      "duration": "01:07",
+      "title": "原创 张国清会见伊朗副总统"
+    },
+    {
+      "order": 4,
+      "duration": "02:32",
+      "title": "原创 世界人工智能合作组织理事会外宾代表走访模速空间 在上海，看到人工智能走进生活的模样"
+    },
+    {
+      "order": 5,
+      "duration": "03:08",
+      "title": "原创 新版《上海市出租汽车条例》实施 网约车、出租车一体化监管 网传“合规整治致运力不足”？市交通委：出车总单量未下降"
+    },
+    {
+      "order": 6,
+      "duration": "01:28",
+      "title": "“湿答答”退场 下半年中心城区首个低温预警发布"
+    },
+    {
+      "order": 7,
+      "duration": "02:02",
+      "title": "原创 寒夜巡街“不漏一人”救助站里灯火可亲"
+    },
+    {
+      "order": 8,
+      "duration": "01:27",
+      "title": "原创 防寒防冻多措并举 物业保障居民安心过冬"
+    },
+    {
+      "order": 9,
+      "duration": "01:02",
+      "title": "原创 保障低温阴雨天用电 双臂机器人首次完成雨中带电作业"
+    },
+    {
+      "order": 10,
+      "duration": "01:08",
+      "title": "原创 上海：多举措稳货源 保障“菜篮子”量足价稳"
+    },
+    {
+      "order": 11,
+      "duration": "00:22",
+      "title": "黑龙江提级调查濒死病猪问题 60人被采取刑事强制措施"
+    },
+    {
+      "order": 12,
+      "duration": "02:44",
+      "title": "原创 上游芯片成本抬升 电脑手机应声涨价"
+    },
+    {
+      "order": 13,
+      "duration": "03:11",
+      "title": "原创 年末消费：将线上潮品搬到线下 把兴趣变成购买力"
+    },
+    {
+      "order": 14,
+      "duration": "02:05",
+      "title": "原创 观众中来：小区居民家中漏水 楼顶竟暗藏垃圾堆"
+    },
+    {
+      "order": 15,
+      "duration": "02:41",
+      "title": "原创 市民艺术夜校 公益定价十年未变 开设近万门课程服务248万人次"
+    },
+    {
+      "order": 16,
+      "duration": "02:07",
+      "title": "原创 海心剧院压力测试收官 即将奏响新年乐章"
+    },
+    {
+      "order": 17,
+      "duration": "02:18",
+      "title": "俄乌冲突持续 向黑海地区蔓延"
+    },
+    {
+      "order": 18,
+      "duration": "00:29",
+      "title": "土耳其5.5级地震引发超70次余震 至少5人受伤"
+    },
+    {
+      "order": 19,
+      "duration": "00:25",
+      "title": "法国多地爆发新一轮示威活动 数百人被捕"
+    }
+  ]
+}
