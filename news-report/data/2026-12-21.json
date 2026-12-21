@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-21",
+  "program": "新闻报道",
+  "channel": "上海电视台新闻综合频道",
+  "scheduled_time": "18:30",
+  "program_id": "7LMwVLeyzn3",
+  "url": "https://www.kankanews.com/program/7LMwVLeyzn3/2026-12-21",
+  "fetched_at_cn": "2026-12-22T05:47:13+08:00",
+  "http_status": 200,
+  "final_url": "https://www.kankanews.com/program/7LMwVLeyzn3/2026-12-21",
+  "status": "ok",
+  "validation_notes": [],
+  "page_meta": {
+    "html_title": "20261221《新闻报道》_新闻报道_看看新闻网",
+    "marker_found": true,
+    "numbered_item_count": 13
+  },
+  "item_count": 13,
+  "items": [
+    {
+      "order": 1,
+      "duration": "33:20",
+      "title": "原创 20261221《新闻报道》"
+    },
+    {
+      "order": 2,
+      "duration": "06:02",
+      "title": "原创 十二届市委十次全会举行 审议通过《中共上海市委关于深入学习贯彻党的二十届五中全会精神持之以恒推进全面从严治党的决定》《关于召开中国共产党上海市第十三次代表大会的决议》"
+    },
+    {
+      "order": 3,
+      "duration": "04:45",
+      "title": "原创 上海：基层党建“小切口”推动高质量发展“大作为”"
+    },
+    {
+      "order": 4,
+      "duration": "02:56",
+      "title": "原创 张园 北区最后三栋建筑平移归位 为南京西路站轨交三线互通奠定基础"
+    },
+    {
+      "order": 5,
+      "duration": "01:58",
+      "title": "原创 记者求证：网帖“虹桥机场昨天深夜打车难，只能住酒店”？网传不实！酒店未满房 网约车候车点旅客不多"
+    },
+    {
+      "order": 6,
+      "duration": "02:02",
+      "title": "原创 虹桥机场昨天深夜打车难？ 出租车企业：未出现运力真空期"
+    },
+    {
+      "order": 7,
+      "duration": "01:51",
+      "title": "原创 申城气温创下半年新低 明起“解冻”回暖"
+    },
+    {
+      "order": 8,
+      "duration": "02:00",
+      "title": "原创 上海：地铁列车提前出库巡道 消除轨道结冰等隐患"
+    },
+    {
+      "order": 9,
+      "duration": "01:57",
+      "title": "原创 在上海定制你的新年 跨界联动享优惠 黄浦区推出“新年做新衣”活动"
+    },
+    {
+      "order": 10,
+      "duration": "01:39",
+      "title": "原创 大学路 南北“家乡味”冬至相逢 街区联动共庆“我们的节日”"
+    },
+    {
+      "order": 11,
+      "duration": "02:29",
+      "title": "原创 降温后沪上医院脑梗、发热患者集中就诊"
+    },
+    {
+      "order": 12,
+      "duration": "01:36",
+      "title": "原创 江桥市场：日均供应蔬菜5000吨 保障寒冬“菜篮子”"
+    },
+    {
+      "order": 13,
+      "duration": "01:20",
+      "title": "原创 智能体擅自写诗办“婚礼” OpenAI紧急叫停测试"
+    }
+  ]
+}
