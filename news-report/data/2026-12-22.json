@@ -1,0 +1,111 @@
+{
+  "date": "2026-12-22",
+  "program": "新闻报道",
+  "channel": "上海电视台新闻综合频道",
+  "scheduled_time": "18:30",
+  "program_id": "7LMwVLeyzn3",
+  "url": "https://www.kankanews.com/program/7LMwVLeyzn3/2026-12-22",
+  "fetched_at_cn": "2026-12-23T03:59:13+08:00",
+  "http_status": 200,
+  "final_url": "https://www.kankanews.com/program/7LMwVLeyzn3/2026-12-22",
+  "status": "ok",
+  "validation_notes": [],
+  "page_meta": {
+    "html_title": "20261222《新闻报道》_新闻报道_看看新闻网",
+    "marker_found": true,
+    "numbered_item_count": 18
+  },
+  "item_count": 18,
+  "items": [
+    {
+      "order": 1,
+      "duration": "33:50",
+      "title": "原创 20261222《新闻报道》"
+    },
+    {
+      "order": 2,
+      "duration": "03:19",
+      "title": "原创 159轮叫价、超32亿成交！青浦徐泾：“828新政”后上海首个溢价率触顶宅地落槌"
+    },
+    {
+      "order": 3,
+      "duration": "01:43",
+      "title": "市政府党组、市人大常委会党组、市政协党组分别召开会议 学习贯彻党的二十届五中全会精神、十二届市委十次全会精神"
+    },
+    {
+      "order": 4,
+      "duration": "01:26",
+      "title": "原创 赵朴初先生诞辰一百二十周年纪念展在上博东馆开幕"
+    },
+    {
+      "order": 5,
+      "duration": "02:33",
+      "title": "原创 上海交通部门回应“打车难” 做好运力监测预警等措施 督促平台纠正不合理派单机制"
+    },
+    {
+      "order": 6,
+      "duration": "03:05",
+      "title": "原创 虹桥枢纽 新规后打车难不难？ 记者深夜开展实测"
+    },
+    {
+      "order": 7,
+      "duration": "02:55",
+      "title": "原创 让中国节焕发时代新韵 “我们的节日·这里是上海”IP发布 激活东方美学与节日经济"
+    },
+    {
+      "order": 8,
+      "duration": "00:40",
+      "title": "原创 冬至：寒深数九序 万象待春归"
+    },
+    {
+      "order": 9,
+      "duration": "02:47",
+      "title": "原创 冬至日迎祭扫高峰 各方护航绿色文明祭扫"
+    },
+    {
+      "order": 10,
+      "duration": "01:06",
+      "title": "原创 冬至大如年 汤团水饺都热销"
+    },
+    {
+      "order": 11,
+      "duration": "02:19",
+      "title": "原创 我国建立新药首发价格形成机制 创新药定价有了新标准 好药更快惠及患者"
+    },
+    {
+      "order": 12,
+      "duration": "01:37",
+      "title": "原创 预防乳腺癌 专家建议定期检查管理情绪"
+    },
+    {
+      "order": 13,
+      "duration": "01:45",
+      "title": "原创 高科技助力菜苗过冬 保障市民“菜篮子”供应"
+    },
+    {
+      "order": 14,
+      "duration": "00:37",
+      "title": "原创 长三角 已统一地方标准73项 40类高频电子证照跨省互认"
+    },
+    {
+      "order": 15,
+      "duration": "01:37",
+      "title": "原创 骑手换电暗藏安全隐患 警方查获2000余块伪劣锂电池"
+    },
+    {
+      "order": 16,
+      "duration": "00:31",
+      "title": "原创 呈现长江大保护上海答卷 《潮头之上》今晚东方卫视开播"
+    },
+    {
+      "order": 17,
+      "duration": "02:00",
+      "title": "美国：众议院通过芯片出口管制法案 欧盟官员发声称“遗憾”"
+    },
+    {
+      "order": 18,
+      "duration": "00:51",
+      "title": "时隔65年 联合国将再设代理秘书长 安理会：推荐联合国副秘书长波拉德为代理秘书长"
+    }
+  ]
+}
