@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-23",
+  "program": "新闻报道",
+  "channel": "上海电视台新闻综合频道",
+  "scheduled_time": "18:30",
+  "program_id": "7LMwVLeyzn3",
+  "url": "https://www.kankanews.com/program/7LMwVLeyzn3/2026-12-23",
+  "fetched_at_cn": "2026-12-24T03:40:16+08:00",
+  "http_status": 200,
+  "final_url": "https://www.kankanews.com/program/7LMwVLeyzn3/2026-12-23",
+  "status": "ok",
+  "validation_notes": [],
+  "page_meta": {
+    "html_title": "20261223《新闻报道》_新闻报道_看看新闻网",
+    "marker_found": true,
+    "numbered_item_count": 14
+  },
+  "item_count": 14,
+  "items": [
+    {
+      "order": 1,
+      "duration": "33:06",
+      "title": "原创 20261223《新闻报道》"
+    },
+    {
+      "order": 2,
+      "duration": "00:35",
+      "title": "词元支持、社区奖励来了！上海出台《实施意见》及“沪十条”支持AI初创OPC"
+    },
+    {
+      "order": 3,
+      "duration": "02:08",
+      "title": "原创 从词元补贴到社区托举 “沪十条”支持AI初创OPC"
+    },
+    {
+      "order": 4,
+      "duration": "03:23",
+      "title": "原创 海上新观察 OPC“沪十条”含金量拆解：500万、5000、5万"
+    },
+    {
+      "order": 5,
+      "duration": "02:38",
+      "title": "原创 市政协常委会会议举行 朱忠明通报经济社会发展情况"
+    },
+    {
+      "order": 6,
+      "duration": "01:55",
+      "title": "原创 朱忠明主持市政府全体会议 审议2027年《政府工作报告》 部署岁末年初工作"
+    },
+    {
+      "order": 7,
+      "duration": "02:13",
+      "title": "原创 凝心铸魂固根本 聚力笃行启新程 学习贯彻党的二十届五中全会精神宣讲活动在沪深入开展"
+    },
+    {
+      "order": 8,
+      "duration": "04:12",
+      "title": "原创 回应市民关切 上海多部门举行出租车新规施行初期通气会 新规落地前三天：网约车在线车辆下降11%至14% 主因系不合规清退"
+    },
+    {
+      "order": 9,
+      "duration": "00:57",
+      "title": "原创 滴滴平台：对标主管部门要求 全力配合支持新规平稳落地"
+    },
+    {
+      "order": 10,
+      "duration": "02:31",
+      "title": "原创 2027“我在黄浦过大年”迎新季活动启动 108项跨年迎新活动 涵盖民俗、演艺、潮展等多元场景"
+    },
+    {
+      "order": 11,
+      "duration": "03:11",
+      "title": "原创 上博东馆八大山人展今起延时开放至21点 开展以来东馆参观人数翻倍 热门作品前排起长队"
+    },
+    {
+      "order": 12,
+      "duration": "02:15",
+      "title": "原创 申城楼市又现“日光盘”“好房子”成追逐热点"
+    },
+    {
+      "order": 13,
+      "duration": "02:09",
+      "title": "原创 上海：今年秋冬季流感疫苗接种超137万剂次 同比增28%"
+    },
+    {
+      "order": 14,
+      "duration": "02:36",
+      "title": "原创 AI虚构材料伪造银行流水 4家空壳公司骗取融资4700余万元"
+    }
+  ]
+}
