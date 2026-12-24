@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-24",
+  "program": "新闻报道",
+  "channel": "上海电视台新闻综合频道",
+  "scheduled_time": "18:30",
+  "program_id": "7LMwVLeyzn3",
+  "url": "https://www.kankanews.com/program/7LMwVLeyzn3/2026-12-24",
+  "fetched_at_cn": "2026-12-25T03:37:52+08:00",
+  "http_status": 200,
+  "final_url": "https://www.kankanews.com/program/7LMwVLeyzn3/2026-12-24",
+  "status": "ok",
+  "validation_notes": [],
+  "page_meta": {
+    "html_title": "20261224《新闻报道》_新闻报道_看看新闻网",
+    "marker_found": true,
+    "numbered_item_count": 16
+  },
+  "item_count": 16,
+  "items": [
+    {
+      "order": 1,
+      "duration": "33:08",
+      "title": "原创 20261224《新闻报道》"
+    },
+    {
+      "order": 2,
+      "duration": "00:34",
+      "title": "中美就吉隆坡经贸磋商联合安排延期达成共识"
+    },
+    {
+      "order": 3,
+      "duration": "00:47",
+      "title": "外交部：再次敦促美方停止将经贸和科技问题政治化、武器化"
+    },
+    {
+      "order": 4,
+      "duration": "02:32",
+      "title": "原创 市交通委：春节前新增1万辆出租车投入市场 盘活存量额度 大众已新增投运300余辆出租车"
+    },
+    {
+      "order": 5,
+      "duration": "01:41",
+      "title": "原创 黄浦江上首座悬索桥建成 明天上午10点通车"
+    },
+    {
+      "order": 6,
+      "duration": "02:21",
+      "title": "原创 北外滩核心区加快打造世界级滨水商务区 密织地下步行网 首条跨街坊地下连通道贯通"
+    },
+    {
+      "order": 7,
+      "duration": "02:43",
+      "title": "原创 “双顶流”成就 上博东馆首次延时开放人气火爆 日均1.5万人次看朱瞻基、八大山人作品 传统文化“出圈”"
+    },
+    {
+      "order": 8,
+      "duration": "02:14",
+      "title": "原创 寒风细雨难挡观众热情 年轻人夜赴上博读懂八大山人"
+    },
+    {
+      "order": 9,
+      "duration": "01:31",
+      "title": "原创 百年张园点亮新春灯火 石库门里寻味海派中国年"
+    },
+    {
+      "order": 10,
+      "duration": "02:16",
+      "title": "原创 “乐游上海·沪动新春”2027元旦春节文化品牌活动启幕 一趟新春专线，打造全城联动欢喜年"
+    },
+    {
+      "order": 11,
+      "duration": "03:14",
+      "title": "原创 浦东“老八样” 舌尖聚乡情"
+    },
+    {
+      "order": 12,
+      "duration": "01:58",
+      "title": "原创 上海：寒潮蓝色预警发布 最冷时刻在周末"
+    },
+    {
+      "order": 13,
+      "duration": "02:57",
+      "title": "原创 上海：居民小区及公共场所配置AED累计23116台"
+    },
+    {
+      "order": 14,
+      "duration": "01:34",
+      "title": "原创 观众中来：内环内燃放高空烟花 一男子被行政处罚"
+    },
+    {
+      "order": 15,
+      "duration": "02:23",
+      "title": "原创 上海公安“三所联动”企业版·半年成绩单 “蓝鲸”护企工作站：化解涉企纠纷3.9万余起 满意度保持90%以上"
+    },
+    {
+      "order": 16,
+      "duration": "01:52",
+      "title": "原创 世界会客厅：对话法国希思黎全球总裁菲利普·多纳诺"
+    }
+  ]
+}
