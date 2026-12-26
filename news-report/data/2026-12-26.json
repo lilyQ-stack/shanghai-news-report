@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-26",
+  "program": "新闻报道",
+  "channel": "上海电视台新闻综合频道",
+  "scheduled_time": "18:30",
+  "program_id": "7LMwVLeyzn3",
+  "url": "https://www.kankanews.com/program/7LMwVLeyzn3/2026-12-26",
+  "fetched_at_cn": "2026-12-27T02:16:32+08:00",
+  "http_status": 200,
+  "final_url": "https://www.kankanews.com/program/7LMwVLeyzn3/2026-12-26",
+  "status": "ok",
+  "validation_notes": [],
+  "page_meta": {
+    "html_title": "20261226《新闻报道》_新闻报道_看看新闻网",
+    "marker_found": true,
+    "numbered_item_count": 14
+  },
+  "item_count": 14,
+  "items": [
+    {
+      "order": 1,
+      "duration": "33:32",
+      "title": "原创 20261226《新闻报道》"
+    },
+    {
+      "order": 2,
+      "duration": "05:11",
+      "title": "原创 张国清出席第1期领导干部学习贯彻党的二十届五中全会精神 专题研讨班开班式并作专题报告 强调铸牢对党忠诚 锤炼坚强党性 坚持严的基调 强化制度治党 严密组织体系 扛起政治责任 在持之以恒推进全面从严治党上走在前列"
+    },
+    {
+      "order": 3,
+      "duration": "02:17",
+      "title": "原创 新一波消费券陆续落地 年末消费市场再添活力"
+    },
+    {
+      "order": 4,
+      "duration": "02:15",
+      "title": "原创 跨年采买人气旺 “年味”摆上团圆桌"
+    },
+    {
+      "order": 5,
+      "duration": "01:53",
+      "title": "原创 沪上年宵花市提前启幕 缤纷繁花扮靓海派新年"
+    },
+    {
+      "order": 6,
+      "duration": "01:41",
+      "title": "原创 入冬后申城最低气温首破冰点 明晨更冷"
+    },
+    {
+      "order": 7,
+      "duration": "02:07",
+      "title": "原创 新闻特写：寒潮下的换电站 暖心又“暖电”"
+    },
+    {
+      "order": 8,
+      "duration": "02:57",
+      "title": "原创 出租车“人证”考试火爆 今年报考人次增长185%"
+    },
+    {
+      "order": 9,
+      "duration": "00:44",
+      "title": "原创 市政协召开政府工作报告征求意见建议专题通报会"
+    },
+    {
+      "order": 10,
+      "duration": "00:42",
+      "title": "原创 上海市工商联（总商会）十五届六次执委会议召开"
+    },
+    {
+      "order": 11,
+      "duration": "02:35",
+      "title": "原创 冰场邂逅江景天际线 滑冰变身城市漫游"
+    },
+    {
+      "order": 12,
+      "duration": "03:19",
+      "title": "原创 小区多个品牌消防灭火器3C失效？相关部门介入处置 属地街道：灭火器已送检 物业落实消防隐患问题整改"
+    },
+    {
+      "order": 13,
+      "duration": "02:45",
+      "title": "原创 观众中来：记者调查：教培机构先后闭店，是巧合还是套路？"
+    },
+    {
+      "order": 14,
+      "duration": "02:33",
+      "title": "原创 留学生遭电诈欲寄金 警方及时拦下600余克黄金"
+    }
+  ]
+}
