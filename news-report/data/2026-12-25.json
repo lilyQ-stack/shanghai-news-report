@@ -5,7 +5,7 @@
   "scheduled_time": "18:30",
   "program_id": "7LMwVLeyzn3",
   "url": "https://www.kankanews.com/program/7LMwVLeyzn3/2026-12-25",
-  "fetched_at_cn": "2026-12-26T03:25:21+08:00",
+  "fetched_at_cn": "2026-12-26T13:43:15+08:00",
   "http_status": 200,
   "final_url": "https://www.kankanews.com/program/7LMwVLeyzn3/2026-12-25",
   "status": "ok",
@@ -13,9 +13,9 @@
   "page_meta": {
     "html_title": "20261225《新闻报道》_新闻报道_看看新闻网",
     "marker_found": true,
-    "numbered_item_count": 18
+    "numbered_item_count": 17
   },
-  "item_count": 18,
+  "item_count": 17,
   "items": [
     {
       "order": 1,
@@ -69,41 +69,36 @@
     },
     {
       "order": 11,
-      "duration": "02:13",
-      "title": "原创 黑鼻羊安家上海野生动物园 “海上盟主”2.0亮相文旅新春季"
-    },
-    {
-      "order": 12,
       "duration": "01:26",
       "title": "原创 “英歌舞”带来潮汕年味 广东优品亮相上海南京路"
     },
     {
-      "order": 13,
+      "order": 12,
       "duration": "00:37",
       "title": "原创 琼味入沪！“海南鲜品”线下选品中心启用"
     },
     {
-      "order": 14,
+      "order": 13,
       "duration": "02:32",
       "title": "原创 东安路：“40岁”水管破裂致路面积水 彻夜抢修今早恢复通行"
     },
     {
-      "order": 15,
+      "order": 14,
       "duration": "02:10",
       "title": "原创 关键功能须与大屏解绑！汽车新国标划出座舱安全红线 在售车型现状如何？记者走访多家门店"
     },
     {
-      "order": 16,
+      "order": 15,
       "duration": "02:25",
       "title": "原创 观众中来：致谢锦旗写谁的名字？全网帮患者家属“捞人”找到医生"
     },
     {
-      "order": 17,
+      "order": 16,
       "duration": "00:43",
       "title": "原创 2026上海10公里精英赛本周日举行 应对低温做好准备"
     },
     {
-      "order": 18,
+      "order": 17,
       "duration": "00:42",
       "title": "日本新财年防卫预算超13万亿日元 连续15年创新高"
     }
