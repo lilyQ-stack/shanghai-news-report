@@ -1,0 +1,106 @@
+{
+  "date": "2026-12-27",
+  "program": "新闻报道",
+  "channel": "上海电视台新闻综合频道",
+  "scheduled_time": "18:30",
+  "program_id": "7LMwVLeyzn3",
+  "url": "https://www.kankanews.com/program/7LMwVLeyzn3/2026-12-27",
+  "fetched_at_cn": "2026-12-28T02:32:58+08:00",
+  "http_status": 200,
+  "final_url": "https://www.kankanews.com/program/7LMwVLeyzn3/2026-12-27",
+  "status": "ok",
+  "validation_notes": [],
+  "page_meta": {
+    "html_title": "20261227《新闻报道》_新闻报道_看看新闻网",
+    "marker_found": true,
+    "numbered_item_count": 17
+  },
+  "item_count": 17,
+  "items": [
+    {
+      "order": 1,
+      "duration": "33:45",
+      "title": "原创 20261227《新闻报道》"
+    },
+    {
+      "order": 2,
+      "duration": "03:19",
+      "title": "原创 记者观察 沪产“巨型充电宝”排队出海 储能柜订单为何涌向中国？"
+    },
+    {
+      "order": 3,
+      "duration": "01:56",
+      "title": "原创 中国青年创青春大赛消费新业态新模式新场景专项赛在沪闭幕 更大力度鼓励青年挺膺担当 支持青年创新创业"
+    },
+    {
+      "order": 4,
+      "duration": "00:53",
+      "title": "原创 郊区零下7度！上海气温创今年新低"
+    },
+    {
+      "order": 5,
+      "duration": "02:16",
+      "title": "原创 虹口 居委干部敲门勤 独居老人有照应"
+    },
+    {
+      "order": 6,
+      "duration": "02:19",
+      "title": "原创 杨浦 踏夜寻人不间断 记者跟随救助站巡查街面"
+    },
+    {
+      "order": 7,
+      "duration": "00:31",
+      "title": "原创 复兴东路地道结冰 交警快速处置保障通行"
+    },
+    {
+      "order": 8,
+      "duration": "00:58",
+      "title": "原创 上海：明天开启升温通道 下一波冷空气跨年而来"
+    },
+    {
+      "order": 9,
+      "duration": "01:29",
+      "title": "原创 上海：“无目的地海上游”试运营收官 明年航次全面加密"
+    },
+    {
+      "order": 10,
+      "duration": "02:08",
+      "title": "原创 长宁 “北临空环”滨水岸线焕新 4.1公里步道将全线贯通"
+    },
+    {
+      "order": 11,
+      "duration": "02:13",
+      "title": "原创 “乐游上海·沪动新春” 商圈搭起百姓舞台 《沪动寻声》音乐场燃情开唱"
+    },
+    {
+      "order": 12,
+      "duration": "02:09",
+      "title": "原创 青浦 土布羊、茭白叶羊齐上新 练塘非遗“羊”气十足"
+    },
+    {
+      "order": 13,
+      "duration": "03:14",
+      "title": "原创 上海10公里精英赛 从防高温到防低温 保障到位完赛率达99.26%"
+    },
+    {
+      "order": 14,
+      "duration": "03:53",
+      "title": "原创 观众中来：动迁11年，等不到大户型！记者调查：市级房源与镇级安置政策为何“对不上号”？"
+    },
+    {
+      "order": 15,
+      "duration": "02:04",
+      "title": "原创 隧道股份：设立5亿科创基金 为超大城市运维减负“放大招”"
+    },
+    {
+      "order": 16,
+      "duration": "00:40",
+      "title": "古巴国家主席：古巴不会投降 也不会措手不及"
+    },
+    {
+      "order": 17,
+      "duration": "01:01",
+      "title": "约20架美军机飞往佛州 美联邦航空局实施管制措施"
+    }
+  ]
+}
