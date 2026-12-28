@@ -1,0 +1,106 @@
+{
+  "date": "2026-12-28",
+  "program": "新闻报道",
+  "channel": "上海电视台新闻综合频道",
+  "scheduled_time": "18:30",
+  "program_id": "7LMwVLeyzn3",
+  "url": "https://www.kankanews.com/program/7LMwVLeyzn3/2026-12-28",
+  "fetched_at_cn": "2026-12-29T07:28:45+08:00",
+  "http_status": 200,
+  "final_url": "https://www.kankanews.com/program/7LMwVLeyzn3/2026-12-28",
+  "status": "ok",
+  "validation_notes": [],
+  "page_meta": {
+    "html_title": "20261228《新闻报道》_新闻报道_看看新闻网",
+    "marker_found": true,
+    "numbered_item_count": 17
+  },
+  "item_count": 17,
+  "items": [
+    {
+      "order": 1,
+      "duration": "33:31",
+      "title": "原创 20261228《新闻报道》"
+    },
+    {
+      "order": 2,
+      "duration": "01:56",
+      "title": "原创 上海国际体操中心改造冲刺 “沪上夜明珠”将焕新亮相"
+    },
+    {
+      "order": 3,
+      "duration": "02:11",
+      "title": "原创 4小时8分钟！京沪首开一站直达高铁"
+    },
+    {
+      "order": 4,
+      "duration": "00:40",
+      "title": "人工智能法草案提请全国人大常委会会议初次审议"
+    },
+    {
+      "order": 5,
+      "duration": "02:43",
+      "title": "原创 反击美国AI公司“筑墙” 开源社区推出MITNC协议"
+    },
+    {
+      "order": 6,
+      "duration": "02:23",
+      "title": "原创 临床投用！阿尔茨海默病早期治疗迎居家新选择"
+    },
+    {
+      "order": 7,
+      "duration": "02:13",
+      "title": "原创 上海鲁迅纪念馆焕新：镇馆之宝《故事新编》134页手稿首次亮相"
+    },
+    {
+      "order": 8,
+      "duration": "00:42",
+      "title": "原创 2026年为民办实事项目：累计投资18.4亿元 完成全年计划106%"
+    },
+    {
+      "order": 9,
+      "duration": "01:58",
+      "title": "原创 我们的节日 花开上海喜迎新年 2027上海国际花卉节·迎春花市即将开市"
+    },
+    {
+      "order": 10,
+      "duration": "01:27",
+      "title": "原创 “乐游上海·沪动新春”活力开场 闵行万象城商圈客流同比增49%"
+    },
+    {
+      "order": 11,
+      "duration": "01:22",
+      "title": "原创 申城开启回暖通道 冷空气跨年“收尾”"
+    },
+    {
+      "order": 12,
+      "duration": "01:57",
+      "title": "原创 儿童流感仍处高峰期 家长需警惕“退了又烧”"
+    },
+    {
+      "order": 13,
+      "duration": "02:24",
+      "title": "原创 50余家支付机构遭遇AI辅助攻击 专家提醒做好权限隔离"
+    },
+    {
+      "order": 14,
+      "duration": "02:22",
+      "title": "原创 老人再婚后竟钱房两空 再婚妻子被撤销监护资格"
+    },
+    {
+      "order": 15,
+      "duration": "01:56",
+      "title": "原创 SiTV智力体育频道明天开播 上海智力体育公开赛同步启动"
+    },
+    {
+      "order": 16,
+      "duration": "02:06",
+      "title": "美国：特朗普称已军事打击古巴 暂无进一步打击计划"
+    },
+    {
+      "order": 17,
+      "duration": "02:38",
+      "title": "原创 美总统称不会签署《2026出口管制现代化法案》"
+    }
+  ]
+}
