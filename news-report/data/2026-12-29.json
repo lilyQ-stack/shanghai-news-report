@@ -1,0 +1,81 @@
+{
+  "date": "2026-12-29",
+  "program": "新闻报道",
+  "channel": "上海电视台新闻综合频道",
+  "scheduled_time": "18:30",
+  "program_id": "7LMwVLeyzn3",
+  "url": "https://www.kankanews.com/program/7LMwVLeyzn3/2026-12-29",
+  "fetched_at_cn": "2026-12-30T04:55:38+08:00",
+  "http_status": 200,
+  "final_url": "https://www.kankanews.com/program/7LMwVLeyzn3/2026-12-29",
+  "status": "ok",
+  "validation_notes": [],
+  "page_meta": {
+    "html_title": "20261229《新闻报道》_新闻报道_看看新闻网",
+    "marker_found": true,
+    "numbered_item_count": 12
+  },
+  "item_count": 12,
+  "items": [
+    {
+      "order": 1,
+      "duration": "33:36",
+      "title": "原创 20261229《新闻报道》"
+    },
+    {
+      "order": 2,
+      "duration": "03:35",
+      "title": "原创 浦东北蔡、闵行浦锦上新！上海年末土拍热度持续 闵行浦锦地块：历经146轮竞价！33.86亿元成交 溢价超32%"
+    },
+    {
+      "order": 3,
+      "duration": "01:38",
+      "title": "原创 冷空气跨年而来 元旦假期申城晴冷"
+    },
+    {
+      "order": 4,
+      "duration": "03:20",
+      "title": "原创 电诈发案数、既遂数、案损数“三下降”上海警方今年累计为群众避免经济损失超45亿元"
+    },
+    {
+      "order": 5,
+      "duration": "01:45",
+      "title": "原创 多地运营商陆续关闭境外来电短信 记者走访上海三大运营商：用户可按需提出关闭申请"
+    },
+    {
+      "order": 6,
+      "duration": "02:33",
+      "title": "原创 上海：商场“购物退税+值机送机”入境消费体验再提质"
+    },
+    {
+      "order": 7,
+      "duration": "02:35",
+      "title": "原创 《梦圆东方·2027东方卫视跨年盛典》12月31日晚全球直播 时空美学与城市共创 情感共鸣与全民互动"
+    },
+    {
+      "order": 8,
+      "duration": "02:02",
+      "title": "原创 金价走低叠加年末效应 申城黄金消费持续升温"
+    },
+    {
+      "order": 9,
+      "duration": "03:41",
+      "title": "原创 观众中来：记者调查 私拉充电线酿悲剧 电动汽车“飞线”充电如何监管？"
+    },
+    {
+      "order": 10,
+      "duration": "02:15",
+      "title": "原创 优质男嘉宾“建国”竟是AI合成 警方破获婚恋诈骗案"
+    },
+    {
+      "order": 11,
+      "duration": "02:05",
+      "title": "原创 青浦：婚姻登记中心落户乡村 带动“甜蜜经济”发展"
+    },
+    {
+      "order": 12,
+      "duration": "02:12",
+      "title": "美国对古巴发动军事行动 卫星图像显示美军空袭致古巴至少8栋建筑损毁"
+    }
+  ]
+}
