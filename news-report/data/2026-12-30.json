@@ -1,0 +1,96 @@
+{
+  "date": "2026-12-30",
+  "program": "新闻报道",
+  "channel": "上海电视台新闻综合频道",
+  "scheduled_time": "18:30",
+  "program_id": "7LMwVLeyzn3",
+  "url": "https://www.kankanews.com/program/7LMwVLeyzn3/2026-12-30",
+  "fetched_at_cn": "2026-12-31T04:23:14+08:00",
+  "http_status": 200,
+  "final_url": "https://www.kankanews.com/program/7LMwVLeyzn3/2026-12-30",
+  "status": "ok",
+  "validation_notes": [],
+  "page_meta": {
+    "html_title": "20261230《新闻报道》_新闻报道_看看新闻网",
+    "marker_found": true,
+    "numbered_item_count": 15
+  },
+  "item_count": 15,
+  "items": [
+    {
+      "order": 1,
+      "duration": "33:18",
+      "title": "原创 20261230《新闻报道》"
+    },
+    {
+      "order": 2,
+      "duration": "08:11",
+      "title": "原创 张国清主持市委经济工作会议 总结2026年经济工作 分析当前形势 部署2027年经济工作 要求坚定信心保持定力用好优势 更好赢得发展主动"
+    },
+    {
+      "order": 3,
+      "duration": "02:00",
+      "title": "原创 张国清主持市委学习讨论会 进一步落实推进党中央赋予的重要战略任务 谋划全市改革发展和民生保障重点工作"
+    },
+    {
+      "order": 4,
+      "duration": "02:51",
+      "title": "原创 光之玉兰 潮起东方 东方枢纽上海东站：主体结构基本建成 计划2027年7月投运"
+    },
+    {
+      "order": 5,
+      "duration": "04:01",
+      "title": "原创 国补“换挡”在即 部分家电卖场客流涨三倍、手机卖断货"
+    },
+    {
+      "order": 6,
+      "duration": "00:20",
+      "title": "六大行明确：个人消费贷财政贴息延至2027年底"
+    },
+    {
+      "order": 7,
+      "duration": "00:56",
+      "title": "原创 强冷空气“跨年”影响申城 元旦假期市区跌破冰点"
+    },
+    {
+      "order": 8,
+      "duration": "00:55",
+      "title": "假期出行提醒：元旦高速不免费"
+    },
+    {
+      "order": 9,
+      "duration": "00:32",
+      "title": "上海警方：跨年夜期间 部分道路交通管制！"
+    },
+    {
+      "order": 10,
+      "duration": "02:02",
+      "title": "原创 苏州河上第36座桥 白玉桥开放人行通行"
+    },
+    {
+      "order": 11,
+      "duration": "00:31",
+      "title": "原创 上海工业博物馆加紧建设 A馆主体钢结构全面完工"
+    },
+    {
+      "order": 12,
+      "duration": "03:42",
+      "title": "原创 马斯克也在盯的“太空光伏板”前沿路线，上海做出来了"
+    },
+    {
+      "order": 13,
+      "duration": "00:35",
+      "title": "原创 民建上海市委会十四届七次全体会议举行"
+    },
+    {
+      "order": 14,
+      "duration": "01:41",
+      "title": "原创 迎春花市今日开市 50个点位全城联动"
+    },
+    {
+      "order": 15,
+      "duration": "02:34",
+      "title": "原创 《梦圆东方·2027东方卫视跨年盛典》明晚全球直播"
+    }
+  ]
+}
