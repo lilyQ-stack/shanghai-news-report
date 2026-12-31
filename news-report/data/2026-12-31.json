@@ -1,0 +1,111 @@
+{
+  "date": "2026-12-31",
+  "program": "新闻报道",
+  "channel": "上海电视台新闻综合频道",
+  "scheduled_time": "18:30",
+  "program_id": "7LMwVLeyzn3",
+  "url": "https://www.kankanews.com/program/7LMwVLeyzn3/2026-12-31",
+  "fetched_at_cn": "2027-01-01T04:38:53+08:00",
+  "http_status": 200,
+  "final_url": "https://www.kankanews.com/program/7LMwVLeyzn3/2026-12-31",
+  "status": "ok",
+  "validation_notes": [],
+  "page_meta": {
+    "html_title": "20261231《新闻报道》_新闻报道_看看新闻网",
+    "marker_found": true,
+    "numbered_item_count": 18
+  },
+  "item_count": 18,
+  "items": [
+    {
+      "order": 1,
+      "duration": "33:19",
+      "title": "原创 20261231《新闻报道》"
+    },
+    {
+      "order": 2,
+      "duration": "02:45",
+      "title": "原创 张国清在调研民生工作时强调 要全面践行人民城市理念 问需于民、问计于民、问效于民 扎实推进民心工程办好民生实事"
+    },
+    {
+      "order": 3,
+      "duration": "00:58",
+      "title": "原创 在上海定制你的新年！1122项特色文旅活动开启新岁"
+    },
+    {
+      "order": 4,
+      "duration": "02:20",
+      "title": "原创 上海1122项活动解锁元旦N种打开方式"
+    },
+    {
+      "order": 5,
+      "duration": "01:39",
+      "title": "原创 强冷空气赶在跨年前抵沪！寒潮、大风、低温预警高挂"
+    },
+    {
+      "order": 6,
+      "duration": "03:17",
+      "title": "原创 跨年大促点燃申城 各大商圈迎“扫货”大军"
+    },
+    {
+      "order": 7,
+      "duration": "01:26",
+      "title": "原创 南京路：购物退税+多语种服务 让外国人吃遍中国味"
+    },
+    {
+      "order": 8,
+      "duration": "02:13",
+      "title": "原创 徐家汇商圈跨年夜 一路逛一路享优惠"
+    },
+    {
+      "order": 9,
+      "duration": "01:48",
+      "title": "原创 梦圆东方·2027东方卫视跨年盛典今晚见面"
+    },
+    {
+      "order": 10,
+      "duration": "03:09",
+      "title": "原创 梦圆东方·2027东方卫视跨年盛典即将上演 近万名观众奔赴现场 造梦舞台蓄势待发"
+    },
+    {
+      "order": 11,
+      "duration": "01:44",
+      "title": "原创 登高启新岁 奋进向未来 东方明珠元旦登高祝福跑明早开跑"
+    },
+    {
+      "order": 12,
+      "duration": "00:11",
+      "title": "原创 东方明珠元旦登高祝福跑明天9：00开跑 东方卫视、五星体育、看看新闻、看东方客户端同步直播"
+    },
+    {
+      "order": 13,
+      "duration": "00:39",
+      "title": "原创 市人大常委会：表决通过《上海市公园条例》等法规和决定"
+    },
+    {
+      "order": 14,
+      "duration": "00:57",
+      "title": "外卖“十条”落地 剑指内卷 外卖平台：不得通过长期、大额补贴排除限制市场竞争"
+    },
+    {
+      "order": 15,
+      "duration": "01:44",
+      "title": "原创 赓续“民族魂”上海鲁迅纪念馆焕新启幕"
+    },
+    {
+      "order": 16,
+      "duration": "00:38",
+      "title": "原创 “小潦草”陪你迎新年！上海站化身城市IP主题车站"
+    },
+    {
+      "order": 17,
+      "duration": "02:11",
+      "title": "原创 创新中彰显热血情怀 动画电影《林冲：风雪山神庙》跨年上映"
+    },
+    {
+      "order": 18,
+      "duration": "00:24",
+      "title": "原创 日本：新潟县发生交通事故 3名中国香港游客死亡"
+    }
+  ]
+}
