@@ -1,0 +1,96 @@
+{
+  "date": "2027-01-01",
+  "program": "新闻报道",
+  "channel": "上海电视台新闻综合频道",
+  "scheduled_time": "18:30",
+  "program_id": "7LMwVLeyzn3",
+  "url": "https://www.kankanews.com/program/7LMwVLeyzn3/2027-01-01",
+  "fetched_at_cn": "2027-01-02T04:58:07+08:00",
+  "http_status": 200,
+  "final_url": "https://www.kankanews.com/program/7LMwVLeyzn3/2027-01-01",
+  "status": "ok",
+  "validation_notes": [],
+  "page_meta": {
+    "html_title": "20270101《新闻报道》_新闻报道_看看新闻网",
+    "marker_found": true,
+    "numbered_item_count": 15
+  },
+  "item_count": 15,
+  "items": [
+    {
+      "order": 1,
+      "duration": "33:38",
+      "title": "原创 20270101《新闻报道》"
+    },
+    {
+      "order": 2,
+      "duration": "03:22",
+      "title": "国家主席习近平发表二〇二七年新年贺词"
+    },
+    {
+      "order": 3,
+      "duration": "03:06",
+      "title": "原创 中共上海市委常委会举行会议 传达学习习近平总书记在中共中央政治局民主生活会上的重要讲话精神"
+    },
+    {
+      "order": 4,
+      "duration": "02:33",
+      "title": "原创 张国清实地检查元旦假期城市安全运行和值班值守情况 看望慰问一线工作人员 要求抓实抓细安全措施 扎实下好“绣花功夫”上心操心用心尽心 全力守护一方平安"
+    },
+    {
+      "order": 5,
+      "duration": "01:47",
+      "title": "原创 市人大常委会会议举行 朱忠明通报经济社会发展情况"
+    },
+    {
+      "order": 6,
+      "duration": "02:23",
+      "title": "原创 上海市市长朱忠明发表2027年元旦献词"
+    },
+    {
+      "order": 7,
+      "duration": "01:34",
+      "title": "原创 中共一大纪念馆 举行元旦升旗仪式 市民游客自发观礼"
+    },
+    {
+      "order": 8,
+      "duration": "03:20",
+      "title": "原创 东方明珠：登高启新岁！元旦登高祝福跑开跑"
+    },
+    {
+      "order": 9,
+      "duration": "02:07",
+      "title": "原创 上海大歌剧院：登“中国扇”开启艺术新年"
+    },
+    {
+      "order": 10,
+      "duration": "01:36",
+      "title": "原创 中外游客上海中心守候一宿 迎接新年第一缕阳光"
+    },
+    {
+      "order": 11,
+      "duration": "01:53",
+      "title": "原创 青浦奥莱 跨年夜消费力拉满 去年销售额超70亿元“亚洲第一”"
+    },
+    {
+      "order": 12,
+      "duration": "02:27",
+      "title": "原创 更上海更烟火 上视新闻综合频道2027焕新出发"
+    },
+    {
+      "order": 13,
+      "duration": "01:56",
+      "title": "原创 梦圆东方·2027东方卫视跨年盛典 收视率位居全国省级卫视第二 网络直播累计观看量逾1.5亿"
+    },
+    {
+      "order": 14,
+      "duration": "00:29",
+      "title": "原创 跨年烟花秀 璀璨迎新年"
+    },
+    {
+      "order": 15,
+      "duration": "02:40",
+      "title": "原创 上海跨年出行畅不畅？记者多点探访"
+    }
+  ]
+}
